@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Northants Builders and Interiors — builders in Northampton (demo)</title>
+<meta name="description" content="Demo website concept for Northants Builders and Interiors Ltd, building and interiors contractor in Northampton.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500;62..125,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --brick:#9C3D2E;
+    --brick-dark:#7A2E22;
+    --mortar:#E9E7E2;
+    --slate:#262A2E;
+    --slate-soft:#4A5056;
+    --sand:#D9B26F;
+    --white:#FBFBFA;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+  body{margin:0;font-family:"Source Sans 3",system-ui,sans-serif;font-size:1.0625rem;line-height:1.6;color:var(--slate);background:var(--white)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+  .wrap{max-width:70rem;margin:0 auto;padding:0 1.5rem}
+
+  .demo-bar{background:var(--slate);color:#fff;font-size:.875rem;padding:.6rem 1.5rem;text-align:center}
+  .demo-bar strong{font-weight:600}
+
+  header.site{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 0}
+  .logo{font-family:"Archivo",sans-serif;font-stretch:75%;font-weight:800;font-size:1.35rem;letter-spacing:.01em;text-decoration:none;color:var(--slate);line-height:1}
+  .logo span{display:block;font-weight:500;font-size:.85rem;font-stretch:100%;color:var(--slate-soft);letter-spacing:0;margin-top:.2rem}
+  .call-link{font-weight:600;text-decoration:none;color:var(--brick)}
+  .call-link:hover{text-decoration:underline}
+
+  /* Hero: the headline is laid into a brick wall */
+  .hero{position:relative;background-color:var(--brick);color:var(--white);overflow:hidden;
+    background-image:
+      linear-gradient(var(--mortar) 3px, transparent 3px),
+      linear-gradient(90deg, var(--mortar) 3px, transparent 3px),
+      linear-gradient(90deg, var(--mortar) 3px, transparent 3px);
+    background-size:120px 44px, 120px 88px, 120px 88px;
+    background-position:0 0, 0 0, 60px 44px;}
+  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(38,42,46,.92) 0%,rgba(38,42,46,.78) 45%,rgba(38,42,46,.15) 100%)}
+  .hero .wrap{position:relative;padding-top:5.5rem;padding-bottom:5.5rem}
+  .hero h1{font-family:"Archivo",sans-serif;font-weight:800;font-stretch:68%;text-transform:none;font-size:clamp(3rem,9vw,6.5rem);line-height:.92;margin:0 0 1.5rem;max-width:9ch;letter-spacing:-.005em}
+  .hero p{max-width:32rem;font-size:1.2rem;margin:0 0 2rem;color:#E9E7E2}
+  .actions{display:flex;flex-wrap:wrap;gap:.75rem}
+  .btn{display:inline-block;padding:.95rem 1.6rem;font-weight:600;text-decoration:none;border-radius:4px}
+  .btn-primary{background:var(--sand);color:var(--slate)}
+  .btn-primary:hover{background:#E6C487}
+  .btn-ghost{border:2px solid var(--white);color:var(--white)}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .proof{margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:2rem;font-size:1rem;color:#E9E7E2}
+  .proof b{display:block;font-family:"Archivo",sans-serif;font-stretch:75%;font-size:1.9rem;color:var(--white);line-height:1.1}
+
+  section{padding:4.5rem 0}
+  h2{font-family:"Archivo",sans-serif;font-weight:800;font-stretch:75%;font-size:clamp(2rem,4vw,2.9rem);line-height:1;margin:0 0 1.75rem;color:var(--slate)}
+
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:3px solid var(--slate)}
+  .work-grid div{padding:1.75rem 1.75rem 1.75rem 0;border-right:1px solid #CFCCC5}
+  .work-grid div + div{padding-left:1.75rem}
+  .work-grid div:last-child{border-right:0}
+  .work-grid h3{font-family:"Archivo",sans-serif;font-stretch:85%;font-weight:800;font-size:1.3rem;margin:0 0 .5rem}
+  .work-grid p{margin:0;color:var(--slate-soft)}
+  @media (max-width:760px){.work-grid{grid-template-columns:1fr}.work-grid div{border-right:0;border-bottom:1px solid #CFCCC5;padding:1.5rem 0!important}}
+
+  .how{background:var(--mortar)}
+  .how-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+  .how ul{margin:0;padding:0;list-style:none}
+  .how li{padding:.9rem 0 .9rem 1.6rem;border-bottom:1px solid #CFCCC5;position:relative}
+  .how li::before{content:"";position:absolute;left:0;top:1.45rem;width:.7rem;height:.35rem;background:var(--brick)}
+  .quote{background:var(--slate);color:var(--white);padding:2rem;border-left:6px solid var(--sand)}
+  .quote blockquote{margin:0 0 .75rem;font-family:"Archivo",sans-serif;font-stretch:85%;font-weight:500;font-size:1.45rem;line-height:1.3}
+  .quote figcaption{font-size:.9rem;opacity:.75}
+  .quote + .quote{margin-top:1rem}
+  @media (max-width:760px){.how-grid{grid-template-columns:1fr}}
+
+  .contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem}
+  .hours{list-style:none;margin:0;padding:0}
+  .hours li{display:flex;justify-content:space-between;padding:.55rem 0;border-bottom:1px solid #CFCCC5}
+  .hours li.closed{color:var(--brick);font-weight:600}
+  .big-phone{font-family:"Archivo",sans-serif;font-stretch:75%;font-weight:800;font-size:clamp(2.2rem,5vw,3.4rem);color:var(--brick);text-decoration:none;display:inline-block;margin:.25rem 0 1rem}
+  .big-phone:hover{color:var(--brick-dark)}
+  @media (max-width:760px){.contact-grid{grid-template-columns:1fr}}
+
+  footer{background:var(--slate);color:#C9CCCF;padding:2rem 0 2.5rem;font-size:.9rem}
+</style>
+</head>
+<body>
+
+<div class="demo-bar" role="note">
+  <strong>Demo website.</strong> A concept prepared by Przemyslaw Maslowski for Northants Builders and Interiors. This is not the company's official site.
+</div>
+
+<div class="wrap">
+  <header class="site">
+    <a class="logo" href="#top">Northants Builders<span>and Interiors Ltd</span></a>
+    <a class="call-link" href="tel:+447925575823">07925 575823</a>
+  </header>
+</div>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Built properly. Finished properly.</h1>
+      <p>Building and interiors work for homes and businesses across Northampton and the surrounding areas.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="tel:+447925575823">Call for a quote</a>
+        <a class="btn btn-ghost" href="#contact">Opening hours</a>
+      </div>
+      <div class="proof">
+        <div><b>5.0 ★</b>on Google</div>
+        <div><b>17</b>recommendations on Facebook</div>
+        <div><b>Ltd</b>registered company</div>
+      </div>
+    </div>
+  </div>
+
+  <section aria-labelledby="work">
+    <div class="wrap">
+      <h2 id="work">What we build</h2>
+      <div class="work-grid">
+        <div>
+          <h3>For your home</h3>
+          <p>Domestic building work, from single jobs to bigger projects across several visits.</p>
+        </div>
+        <div>
+          <h3>For your business</h3>
+          <p>Commercial building work for shops, offices and other premises.</p>
+        </div>
+        <div>
+          <h3>Interiors</h3>
+          <p>Inside finishing work, done to a standard you'll be happy to live or work with.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="how-h">
+    <div class="wrap how-grid">
+      <div>
+        <h2 id="how-h">How we work</h2>
+        <ul>
+          <li>We work to your timeframe, so the job is finished when you need it.</li>
+          <li>We don't sign a job off until it's done to a high standard.</li>
+          <li>Many customers come back to us for their next job.</li>
+        </ul>
+      </div>
+      <div>
+        <figure class="quote" style="margin:0">
+          <blockquote>“Piktor and his colleagues are absolutely fantastic.”</blockquote>
+          <figcaption>Google review</figcaption>
+        </figure>
+        <figure class="quote" style="margin-left:0;margin-right:0;margin-bottom:0">
+          <blockquote>“They will be used in my home again soon that's for sure.”</blockquote>
+          <figcaption>Google review</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact-grid">
+      <div>
+        <h2 id="contact-h">Talk to us about your job</h2>
+        <p>Call to talk through what you need and arrange a visit. Based in Northampton (NN3), working across Northamptonshire.</p>
+        <a class="big-phone" href="tel:+447925575823">07925 575823</a>
+      </div>
+      <div>
+        <h2>Opening hours</h2>
+        <ul class="hours">
+          <li><span>Monday</span><span>8am – 5pm</span></li>
+          <li><span>Tuesday</span><span>8am – 5pm</span></li>
+          <li><span>Wednesday</span><span>8am – 5pm</span></li>
+          <li><span>Thursday</span><span>8am – 5pm</span></li>
+          <li><span>Friday</span><span>8am – 5pm</span></li>
+          <li class="closed"><span>Saturday</span><span>Closed</span></li>
+          <li class="closed"><span>Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Northants Builders and Interiors Ltd, Northampton. Demo site prepared by Przemyslaw Maslowski. Details taken from the company's public Google listing.
+  </div>
+</footer>
+
+</body>
+</html>
