@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RCH Electrical (Midlands) Ltd — domestic electrician in Milton Keynes (demo)</title>
+<meta name="description" content="Demo website concept for RCH Electrical (Midlands) Ltd, an NICEIC Part P domestic electrician in Shenley Lodge, Milton Keynes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500;75..125,800&family=IBM+Plex+Mono:wght@500;600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --board:#0F1B2A;      /* consumer-unit navy */
+    --board-2:#16263A;
+    --rail:#22374F;
+    --live:#E8892B;       /* copper / live amber */
+    --live-soft:#FBE7D1;
+    --earth:#9CCB3B;      /* earth green, used sparingly */
+    --paper:#F5F3EE;
+    --ink:#121A24;
+    --muted:#4E5B69;
+    --line:#D9D4C9;
+    --white:#FFFFFF;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Public Sans",system-ui,sans-serif;font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--paper)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--live);outline-offset:3px;border-radius:3px}
+  .wrap{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+  h1,h2,h3{font-family:"Archivo",sans-serif;font-stretch:85%;line-height:1.02;margin:0;letter-spacing:-.01em}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase;font-size:.78rem}
+
+  .demo-bar{background:var(--live);color:var(--ink);font-size:.875rem;padding:.6rem 1.25rem;text-align:center;font-weight:600}
+
+  /* header */
+  .top{background:var(--board);color:#fff}
+  header.site{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+  .logo .mark{width:38px;height:38px;border:2px solid var(--live);border-radius:6px;display:grid;place-items:center;position:relative}
+  .logo .mark::before{content:"";width:12px;height:20px;background:var(--live);
+    clip-path:polygon(60% 0,0 58%,45% 58%,30% 100%,100% 38%,55% 38%)}
+  .logo b{font-family:"Archivo",sans-serif;font-stretch:110%;font-weight:800;font-size:1.25rem;letter-spacing:.02em}
+  .logo small{display:block;color:#AFC0D2;font-weight:400}
+  nav.links{display:flex;gap:1.25rem;align-items:center}
+  nav.links a{text-decoration:none;color:#D5DEE8;font-size:.95rem}
+  nav.links a:hover{color:#fff}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.2rem;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-live{background:var(--live);color:var(--ink)}
+  .btn-live:hover{background:#F39A40}
+  .btn-ghost{border-color:#3B5571;color:#fff}
+  .btn-ghost:hover{border-color:#fff}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;padding:3.5rem 0 4.5rem;
+    background:
+      linear-gradient(var(--board) 0 0) padding-box,
+      var(--board);
+  }
+  .hero::before{content:"";position:absolute;inset:0;opacity:.35;pointer-events:none;
+    background-image:
+      linear-gradient(#22374F 1px,transparent 1px),
+      linear-gradient(90deg,#22374F 1px,transparent 1px);
+    background-size:28px 28px;
+    mask-image:linear-gradient(180deg,#000 30%,transparent 100%)}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+  .hero h1{color:#fff;font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800}
+  .hero h1 em{font-style:normal;color:var(--live)}
+  .hero p.lead{color:#C7D3DF;font-size:1.15rem;max-width:34rem;margin:1.25rem 0 1.75rem}
+  .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.5rem;padding:0;list-style:none}
+  .tags li{color:var(--live);border:1px solid #3B5571;border-radius:4px;padding:.3rem .6rem}
+  .cta{display:flex;flex-wrap:wrap;gap:.75rem}
+  .rating{display:flex;align-items:center;gap:.75rem;margin-top:2rem;color:#C7D3DF}
+  .rating .stars{color:var(--live);letter-spacing:.15em;font-size:1.1rem}
+  .rating b{color:#fff;font-family:"Archivo",sans-serif;font-size:1.6rem}
+
+  /* consumer unit graphic */
+  .unit{background:var(--board-2);border:2px solid var(--rail);border-radius:14px;padding:1.25rem;box-shadow:0 30px 60px -30px #000}
+  .unit-head{display:flex;justify-content:space-between;align-items:center;color:#8EA3B8;margin-bottom:1rem}
+  .unit-head .dot{width:9px;height:9px;border-radius:50%;background:var(--earth);box-shadow:0 0 10px var(--earth)}
+  .breakers{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;background:var(--rail);padding:.6rem;border-radius:8px}
+  .mcb{background:#EDEAE3;border-radius:4px;height:150px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:.45rem .2rem}
+  .mcb .sw{width:58%;height:38px;border-radius:3px;background:var(--ink);position:relative;transition:transform .4s ease}
+  .mcb .sw::after{content:"";position:absolute;left:20%;right:20%;top:6px;height:4px;background:var(--live);border-radius:2px}
+  .mcb.main .sw{background:var(--live)}
+  .mcb.main .sw::after{background:var(--ink)}
+  .mcb .lbl{writing-mode:vertical-rl;transform:rotate(180deg);font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+  .unit-foot{margin-top:1rem;color:#8EA3B8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+  @media (prefers-reduced-motion:no-preference){
+    .mcb .sw{animation:flick .6s ease both}
+    .mcb:nth-child(2) .sw{animation-delay:.1s}.mcb:nth-child(3) .sw{animation-delay:.2s}
+    .mcb:nth-child(4) .sw{animation-delay:.3s}.mcb:nth-child(5) .sw{animation-delay:.4s}
+    .mcb:nth-child(6) .sw{animation-delay:.5s}
+    @keyframes flick{from{transform:translateY(55px)}to{transform:translateY(0)}}
+  }
+
+  /* sections */
+  section{padding:4.5rem 0}
+  .eyebrow{color:var(--live);display:block;margin-bottom:.6rem}
+  h2{font-size:clamp(2rem,4.2vw,3rem);font-weight:800}
+  .intro{max-width:40rem;color:var(--muted);margin:.9rem 0 0}
+
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:2.5rem;border-top:2px solid var(--ink)}
+  .svc{padding:1.5rem 1.25rem 1.75rem 0;border-bottom:1px solid var(--line)}
+  .svc:not(:nth-child(3n)){border-right:1px solid var(--line)}
+  .svc:not(:nth-child(3n+1)){padding-left:1.25rem}
+  .svc .num{color:var(--muted)}
+  .svc h3{font-size:1.45rem;margin:.5rem 0 .4rem}
+  .svc p{margin:0;color:var(--muted);font-size:.98rem}
+
+  .creds{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .cred-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:2rem}
+  .cred{border-left:3px solid var(--live);padding:.2rem 0 .2rem 1rem}
+  .cred b{display:block;font-family:"Archivo",sans-serif;font-size:1.3rem;font-weight:800}
+  .cred span{color:var(--muted);font-size:.95rem}
+
+  .reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;margin-top:2.5rem}
+  blockquote{margin:0;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:1.5rem 1.5rem 1.25rem;position:relative}
+  blockquote::before{content:"";position:absolute;left:1.5rem;top:-1px;width:42px;height:3px;background:var(--live)}
+  blockquote p{font-family:"Archivo",sans-serif;font-size:1.35rem;line-height:1.25;margin:0 0 .9rem;font-weight:500}
+  blockquote footer{color:var(--muted)}
+  .tagcloud{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem;padding:0;list-style:none}
+  .tagcloud li{background:var(--live-soft);border-radius:999px;padding:.35rem .8rem;font-size:.9rem}
+
+  .visit{background:var(--board);color:#fff}
+  .visit .intro{color:#C7D3DF}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:2.5rem}
+  table.hours{width:100%;border-collapse:collapse}
+  table.hours td{padding:.65rem 0;border-bottom:1px solid var(--rail)}
+  table.hours td:last-child{text-align:right;font-family:"IBM Plex Mono",monospace}
+  .contact-card{background:var(--board-2);border:1px solid var(--rail);border-radius:12px;padding:1.75rem}
+  .contact-card .phone{font-family:"Archivo",sans-serif;font-size:2.2rem;font-weight:800;text-decoration:none;color:var(--live);display:inline-block;margin:.3rem 0 1rem}
+  .contact-card address{font-style:normal;color:#C7D3DF;margin-bottom:1.5rem}
+
+  footer.site{background:#0A121C;color:#8EA3B8;padding:2rem 0;font-size:.9rem}
+  footer.site .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  .call-fab{display:none}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr}
+    .services{grid-template-columns:1fr 1fr}
+    .svc{border-right:none!important;padding-left:0!important}
+    .svc:nth-child(odd){border-right:1px solid var(--line)!important;padding-right:1.25rem}
+    .svc:nth-child(even){padding-left:1.25rem!important}
+    .cred-grid{grid-template-columns:1fr 1fr}
+    .visit-grid,.reviews{grid-template-columns:1fr}
+  }
+  @media (max-width:600px){
+    nav.links a:not(.btn){display:none}
+    .services{grid-template-columns:1fr}
+    .svc{border-right:none!important;padding-left:0!important;padding-right:0!important}
+    .cred-grid{grid-template-columns:1fr}
+    .mcb{height:120px}
+    .call-fab{display:flex;position:fixed;left:1rem;right:1rem;bottom:1rem;justify-content:center;z-index:10;box-shadow:0 10px 30px -10px #000}
+    footer.site{padding-bottom:5.5rem}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar" role="note">Demo website. A concept prepared by Przemyslaw Maslowski for RCH Electrical (Midlands) Ltd. This is not RCH Electrical's official site.</div>
+
+<div class="top">
+  <div class="wrap">
+    <header class="site">
+      <a class="logo" href="#top" aria-label="RCH Electrical (Midlands) Ltd, home">
+        <span class="mark" aria-hidden="true"></span>
+        <span><b>RCH ELECTRICAL</b><small class="mono">(Midlands) Ltd · Milton Keynes</small></span>
+      </a>
+      <nav class="links" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Hours &amp; contact</a>
+        <a class="btn btn-live" href="tel:+441908200243">Call 01908 200243</a>
+      </nav>
+    </header>
+  </div>
+</div>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <ul class="tags mono" aria-label="Credentials">
+          <li>NICEIC</li><li>Part P</li><li>Competent Person Scheme</li>
+        </ul>
+        <h1 id="hero-title">Your local electrician, <em>done properly.</em></h1>
+        <p class="lead">Domestic electrical work across Milton Keynes and the surrounding areas, from a new socket or light switch to new circuits, consumer units and security lighting.</p>
+        <div class="cta">
+          <a class="btn btn-live" href="tel:+441908200243">Call 01908 200243</a>
+          <a class="btn btn-ghost" href="#contact">Opening hours</a>
+        </div>
+        <div class="rating">
+          <b>5.0</b>
+          <span><span class="stars" aria-hidden="true">★★★★★</span><br>from 42 Google reviews</span>
+        </div>
+      </div>
+
+      <figure class="unit" aria-label="Illustration of a consumer unit with breakers labelled by service" style="margin:0">
+        <div class="unit-head mono"><span>Board · MK5</span><span class="dot" aria-hidden="true"></span></div>
+        <div class="breakers" aria-hidden="true">
+          <div class="mcb main"><span class="sw"></span><span class="lbl">Main</span></div>
+          <div class="mcb"><span class="sw"></span><span class="lbl">Circuits</span></div>
+          <div class="mcb"><span class="sw"></span><span class="lbl">Sockets</span></div>
+          <div class="mcb"><span class="sw"></span><span class="lbl">Lighting</span></div>
+          <div class="mcb"><span class="sw"></span><span class="lbl">Security</span></div>
+          <div class="mcb"><span class="sw"></span><span class="lbl">Outdoor</span></div>
+        </div>
+        <figcaption class="unit-foot mono"><span>Established 10+ years</span><span>All switched on</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <span class="eyebrow mono">What we do</span>
+      <h2 id="svc-title">All your domestic electrical needs</h2>
+      <p class="intro">Every job is quoted individually, so please call for prices. Typical work includes:</p>
+      <div class="services">
+        <div class="svc"><span class="num mono">01</span><h3>New circuits</h3><p>New circuits added to your home by a registered electrician.</p></div>
+        <div class="svc"><span class="num mono">02</span><h3>Consumer units</h3><p>Consumer unit (fuse box) work by a Part P registered electrician.</p></div>
+        <div class="svc"><span class="num mono">03</span><h3>Security lights</h3><p>Security lights and external lighting fitted around your home.</p></div>
+        <div class="svc"><span class="num mono">04</span><h3>Indoor lighting</h3><p>New light fittings and lighting changes inside your home.</p></div>
+        <div class="svc"><span class="num mono">05</span><h3>Sockets &amp; switches</h3><p>Faulty sockets and light switches found and fixed.</p></div>
+        <div class="svc"><span class="num mono">06</span><h3>Design</h3><p>Help planning the electrics for your project, with honest advice.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="creds" aria-labelledby="cred-title">
+    <div class="wrap">
+      <span class="eyebrow mono">Why RCH</span>
+      <h2 id="cred-title">Registered, established, local</h2>
+      <div class="cred-grid">
+        <div class="cred"><b>NICEIC</b><span>Part P domestic electrician</span></div>
+        <div class="cred"><b>CPS listed</b><span>On the government's Competent Person Scheme</span></div>
+        <div class="cred"><b>Since 2006</b><span>RCH Electrical (Midlands) Ltd, a limited company</span></div>
+        <div class="cred"><b>7 days</b><span>Open every day, including weekends</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="rev-title">
+    <div class="wrap">
+      <span class="eyebrow mono">5.0 · 42 Google reviews</span>
+      <h2 id="rev-title">What customers say</h2>
+      <div class="reviews">
+        <blockquote><p>“He was very professional and I would highly recommend his services.”</p><footer class="mono">Google review</footer></blockquote>
+        <blockquote><p>“Great advice, good prices, does a lovely job and is neat and tidy.”</p><footer class="mono">Google review</footer></blockquote>
+        <blockquote><p>“Rob was available at short notice on a Saturday.”</p><footer class="mono">Google review</footer></blockquote>
+        <blockquote><p>“Very reliable service.”</p><footer class="mono">Google review</footer></blockquote>
+      </div>
+      <ul class="tagcloud" aria-label="Most mentioned in reviews">
+        <li>High standard of work</li><li>Value</li><li>Friendly &amp; professional</li><li>Tidiness</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="visit" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <span class="eyebrow mono">Get in touch</span>
+      <h2 id="contact-title">Opening hours &amp; contact</h2>
+      <p class="intro">Ring to book a visit or ask for a quote.</p>
+      <div class="visit-grid">
+        <table class="hours">
+          <caption class="mono" style="text-align:left;color:#8EA3B8;padding-bottom:.5rem">Opening hours</caption>
+          <tbody>
+            <tr><td>Monday</td><td>8:00 – 20:00</td></tr>
+            <tr><td>Tuesday</td><td>8:00 – 20:00</td></tr>
+            <tr><td>Wednesday</td><td>8:00 – 20:00</td></tr>
+            <tr><td>Thursday</td><td>8:00 – 20:00</td></tr>
+            <tr><td>Friday</td><td>8:00 – 20:00</td></tr>
+            <tr><td>Saturday</td><td>9:30 – 20:00</td></tr>
+            <tr><td>Sunday</td><td>9:30 – 20:00</td></tr>
+          </tbody>
+        </table>
+        <div class="contact-card">
+          <span class="mono" style="color:#8EA3B8">Call</span><br>
+          <a class="phone" href="tel:+441908200243">01908 200243</a>
+          <address>RCH Electrical (Midlands) Ltd<br>11 Paxton Crescent, Shenley Lodge<br>Milton Keynes MK5 7PX</address>
+          <div class="cta">
+            <a class="btn btn-live" href="tel:+441908200243">Call now</a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=RCH+Electrical+(Midlands)+Ltd%2C+11+Paxton+Cres%2C+Milton+Keynes+MK5+7PX" target="_blank" rel="noopener">Directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© RCH Electrical (Midlands) Ltd · Company no. 05852042</span>
+    <span>Demo concept by Przemyslaw Maslowski</span>
+  </div>
+</footer>
+
+<a class="btn btn-live call-fab" href="tel:+441908200243">Call 01908 200243</a>
+
+</body>
+</html>
