@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Binzy Building Services Ltd (BBS) — building and home maintenance, Milton Keynes (demo)</title>
+<meta name="description" content="Demo website concept for Binzy Building Services Ltd (BBS), a family-run building and home maintenance firm in Milton Keynes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#1E3A31;
+    --forest-2:#27493E;
+    --ochre:#E3B23C;
+    --ochre-soft:#F7E7BC;
+    --brick:#B4532F;
+    --paper:#F4F1E8;
+    --card:#FFFDF7;
+    --ink:#17211D;
+    --muted:#4D5A54;
+    --line:#D8D2C2;
+    --rule:#BFD3E6;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Atkinson Hyperlegible",system-ui,sans-serif;font-size:1.125rem;line-height:1.6;color:var(--ink);background:var(--paper)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--brick);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+  h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.05;margin:0;letter-spacing:-.015em}
+  h2{font-size:clamp(1.9rem,4vw,2.75rem);font-weight:800}
+  .eyebrow{font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brick);margin:0 0 .6rem}
+
+  .demo-bar{background:var(--ochre);color:var(--ink);font-size:.9rem;padding:.6rem 1.25rem;text-align:center;font-weight:700;line-height:1.4}
+
+  /* header */
+  .top{background:var(--forest);color:#fff}
+  header.site{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+  .mark{width:46px;height:46px;border-radius:10px;background:var(--ochre);color:var(--forest);display:grid;place-items:center;
+    font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.05rem;letter-spacing:.02em;position:relative}
+  .mark::after{content:"";position:absolute;left:8px;right:8px;bottom:8px;height:3px;background:var(--forest);border-radius:2px}
+  .logo b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.2rem;line-height:1.1}
+  .logo small{display:block;font-size:.85rem;opacity:.8}
+  nav.links{display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap}
+  nav.links a{text-decoration:none;font-size:1rem;opacity:.9}
+  nav.links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+  .btn{display:inline-flex;align-items:center;gap:.55rem;font-weight:700;text-decoration:none;border-radius:999px;padding:.85rem 1.4rem;font-size:1.05rem;border:2px solid transparent;transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-call{background:var(--ochre);color:var(--forest)}
+  .btn-ghost{border-color:currentColor;color:inherit}
+  .btn svg{width:20px;height:20px;flex:none}
+
+  /* hero */
+  .hero{padding:3.5rem 0 4.5rem;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:auto -10% -40% auto;width:40rem;height:40rem;border-radius:50%;background:var(--forest-2);opacity:.7}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+  .hero h1{font-size:clamp(2.6rem,6.2vw,4.6rem);font-weight:800}
+  .hero h1 em{font-style:normal;color:var(--ochre)}
+  .hero p.lead{font-size:1.25rem;max-width:34rem;margin:1.25rem 0 1.75rem;opacity:.92}
+  .cta-row{display:flex;gap:.85rem;flex-wrap:wrap}
+
+  /* job sheet */
+  .sheet{background:var(--card);color:var(--ink);border-radius:6px;padding:1.6rem 1.6rem 1.4rem 3.1rem;position:relative;
+    box-shadow:0 22px 40px -18px rgba(0,0,0,.55);transform:rotate(1.6deg);
+    background-image:linear-gradient(to bottom,transparent 2.35rem,var(--rule) 2.35rem,var(--rule) calc(2.35rem + 1px),transparent calc(2.35rem + 1px));
+    background-size:100% 2.4rem;background-position:0 1.2rem}
+  .sheet::before{content:"";position:absolute;top:0;bottom:0;left:2.2rem;width:2px;background:#E7A9A0}
+  .sheet::after{content:"";position:absolute;top:-14px;left:50%;width:110px;height:28px;margin-left:-55px;background:rgba(227,178,60,.85);transform:rotate(-2deg)}
+  .sheet h3{font-family:"Caveat",cursive;font-weight:600;font-size:1.9rem;line-height:2.4rem;margin:0 0 .1rem;color:var(--forest)}
+  .sheet ul{list-style:none;margin:0;padding:0}
+  .sheet li{font-family:"Caveat",cursive;font-size:1.45rem;line-height:2.4rem;display:flex;justify-content:space-between;gap:.75rem;position:relative}
+  .sheet li::before{content:"";position:absolute;left:-2.15rem;top:.7rem;width:1rem;height:1rem;border:2px solid var(--forest);border-radius:3px}
+  .sheet li::after{content:"";position:absolute;left:-1.95rem;top:.62rem;width:.45rem;height:.85rem;border:solid var(--brick);border-width:0 3px 3px 0;transform:rotate(40deg) scale(0);transform-origin:center;animation:tick .35s ease forwards}
+  .sheet li:nth-child(1)::after{animation-delay:.3s}
+  .sheet li:nth-child(2)::after{animation-delay:.55s}
+  .sheet li:nth-child(3)::after{animation-delay:.8s}
+  .sheet li:nth-child(4)::after{animation-delay:1.05s}
+  .sheet li:nth-child(5)::after{animation-delay:1.3s}
+  .sheet li:nth-child(6)::after{animation-delay:1.55s}
+  .sheet li span{color:var(--muted);font-size:1.2rem;white-space:nowrap}
+  .sheet .note{font-size:.8rem;color:var(--muted);margin:.6rem 0 0;font-family:"Atkinson Hyperlegible",sans-serif;line-height:1.4}
+  @keyframes tick{to{transform:rotate(40deg) scale(1)}}
+
+  /* trust strip */
+  .strip{background:var(--ochre-soft);border-bottom:1px solid var(--line)}
+  .strip ul{list-style:none;margin:0;padding:1.4rem 0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  .strip li{display:flex;gap:.8rem;align-items:flex-start}
+  .strip b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.2rem}
+  .strip small{color:var(--muted);font-size:.95rem}
+  .dot{flex:none;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--forest);color:var(--ochre);display:grid;place-items:center;font-weight:800;font-family:"Bricolage Grotesque",sans-serif}
+
+  section.block{padding:4.5rem 0}
+  .intro{max-width:42rem;margin-bottom:2.5rem}
+  .intro p{color:var(--muted);margin:.9rem 0 0}
+
+  /* services */
+  .services{display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:1rem}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.3rem 1.3rem;position:relative}
+  .svc .ico{width:44px;height:44px;border-radius:10px;background:var(--forest);display:grid;place-items:center;margin-bottom:.9rem}
+  .svc .ico svg{width:24px;height:24px;stroke:var(--ochre);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .svc h3{font-size:1.25rem;font-weight:800;margin-bottom:.35rem}
+  .svc p{margin:0;color:var(--muted);font-size:1rem;line-height:1.5}
+  .price-note{margin:1.5rem 0 0;font-size:1rem;color:var(--muted)}
+  .price-note b{color:var(--ink)}
+
+  /* reviews */
+  .reviews{background:var(--forest);color:#fff}
+  .reviews .eyebrow{color:var(--ochre)}
+  .reviews .intro p{color:rgba(255,255,255,.8)}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  figure.q{margin:0;background:var(--forest-2);border-radius:14px;padding:1.5rem;display:flex;flex-direction:column;justify-content:space-between;gap:1rem;border-top:4px solid var(--ochre)}
+  figure.q blockquote{margin:0;font-family:"Bricolage Grotesque",sans-serif;font-size:1.3rem;line-height:1.3;font-weight:600}
+  figure.q figcaption{font-size:.92rem;color:rgba(255,255,255,.75)}
+  .reviews .more{margin-top:1.75rem}
+  .reviews .more a{color:var(--ochre)}
+
+  /* how it works */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;counter-reset:s}
+  .step{border-left:4px solid var(--ochre);padding:.25rem 0 .25rem 1.1rem}
+  .step h3{font-size:1.2rem;font-weight:800;margin-bottom:.3rem}
+  .step h3::before{counter-increment:s;content:counter(s) ". ";color:var(--brick)}
+  .step p{margin:0;color:var(--muted)}
+
+  /* area + contact */
+  .area-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1.25rem 0}
+  .chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;font-size:.98rem}
+  .contact-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.8rem}
+  .contact-card dl{margin:1rem 0 1.5rem;display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.25rem}
+  .contact-card dt{font-weight:700}
+  .contact-card dd{margin:0;color:var(--muted)}
+  .contact-card .btn-call{background:var(--forest);color:#fff}
+  .contact-card .btn-ghost{color:var(--forest)}
+
+  footer{background:var(--ink);color:rgba(255,255,255,.75);font-size:.92rem;padding:2rem 0}
+  footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  @media (max-width:860px){
+    .hero-grid,.area-grid{grid-template-columns:1fr}
+    .quotes,.steps{grid-template-columns:1fr}
+    .strip ul{grid-template-columns:1fr}
+    .sheet{transform:none;margin-top:1rem}
+    nav.links a.navlink{display:none}
+    .services{grid-template-columns:1fr}
+    .sheet{padding-right:1rem}
+    .sheet li{font-size:1.3rem}
+    .sheet li span{font-size:1rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .sheet li::after{transform:rotate(40deg) scale(1)}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar" role="note">Demo website. A concept prepared by Przemyslaw Maslowski for Binzy Building Services Ltd. This is not Binzy Building Services' official site.</div>
+
+<div class="top">
+  <div class="wrap">
+    <header class="site">
+      <a class="logo" href="#top" aria-label="Binzy Building Services, home">
+        <span class="mark" aria-hidden="true">BBS</span>
+        <span><b>Binzy Building Services</b><small>Building &amp; home maintenance · Milton Keynes</small></span>
+      </a>
+      <nav class="links" aria-label="Main">
+        <a class="navlink" href="#services">Services</a>
+        <a class="navlink" href="#reviews">Reviews</a>
+        <a class="navlink" href="#contact">Contact</a>
+        <a class="btn btn-call" href="tel:+447581187738">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          07581 187738
+        </a>
+      </nav>
+    </header>
+
+    <div class="hero" id="top">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow" style="color:var(--ochre)">Family firm · Nick Bowden &amp; team</p>
+          <h1>From a dripping tap to a <em>full bathroom refit</em>.</h1>
+          <p class="lead">Plumbing, electrics, decorating, fencing, roofing repairs and general building work around Milton Keynes. Listed on the Age UK Milton Keynes Trusted Traders scheme.</p>
+          <div class="cta-row">
+            <a class="btn btn-call" href="tel:+447581187738">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+              Call for a quote
+            </a>
+            <a class="btn btn-ghost" href="#services">See what we do</a>
+          </div>
+        </div>
+
+        <div class="sheet" aria-label="Examples of jobs customers have reviewed">
+          <h3>Recent jobs</h3>
+          <ul>
+            <li>Kitchen tap replaced <span>MK</span></li>
+            <li>New garden fence <span>MK</span></li>
+            <li>Soffits, fascias &amp; gutters <span>Tattenhoe</span></li>
+            <li>Loft insulation <span>Pennyland</span></li>
+            <li>Mains water leak fixed <span>Fenny Stratford</span></li>
+            <li>Shed felt roof renewed <span>Stony Stratford</span></li>
+          </ul>
+          <p class="note">Taken from customer reviews on the Age UK Milton Keynes Trusted Traders scheme.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">
+    <ul>
+      <li><span class="dot" aria-hidden="true">✓</span><span><b>Age UK MK Trusted Trader</b><small>Insurance checked and customer references taken up by the scheme</small></span></li>
+      <li><span class="dot" aria-hidden="true">57</span><span><b>Customer reviews</b><small>Published on the Age UK Milton Keynes Trusted Traders page</small></span></li>
+      <li><span class="dot" aria-hidden="true">’11</span><span><b>Limited company since 2011</b><small>Binzy Building Services Ltd, company no. 07753898</small></span></li>
+    </ul>
+  </div>
+</div>
+
+<main>
+  <section class="block" id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="intro">
+        <p class="eyebrow">Services</p>
+        <h2 id="svc-h">One call for the jobs around the house</h2>
+        <p>No job too small. Customers call Nick for a single tap, then keep him on for the next job and the one after that.</p>
+      </div>
+      <div class="services">
+        <article class="svc">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.7S6 9.2 6 14a6 6 0 0 0 12 0c0-4.8-6-11.3-6-11.3z"/></svg></div>
+          <h3>Plumbing &amp; heating</h3>
+          <p>Leaks, taps and wastes, toilet cisterns, washing machine plumbing, showers and boiler servicing.</p>
+        </article>
+        <article class="svc">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+          <h3>Electrical</h3>
+          <p>Electrical faults, light switches, LED lighting and security lights.</p>
+        </article>
+        <article class="svc">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+          <h3>Bathrooms &amp; tiling</h3>
+          <p>Bathroom refits, including accessibility fittings, plus kitchen and bathroom tiling.</p>
+        </article>
+        <article class="svc">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21V8l3-3 3 3v13M15 21V8l3-3 3 3v13M3 12h18M3 17h18"/></svg></div>
+          <h3>Fencing &amp; gates</h3>
+          <p>New fences, storm-damaged panels put right, gate repairs and painting.</p>
+        </article>
+        <article class="svc">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 10v10h14V10"/></svg></div>
+          <h3>Roofs, gutters &amp; fascias</h3>
+          <p>Soffits, fascias, guttering and gutter cleaning, roof tiles, and shed and garage felt roofs.</p>
+        </article>
+        <article class="svc">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V10h12v10M9 10V6h6v4"/></svg></div>
+          <h3>Building &amp; maintenance</h3>
+          <p>Small building work, brickwork, woodwork, bannisters and rails, door, lock and garage door repairs, access ramps.</p>
+        </article>
+        <article class="svc">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 3 5 17M5 3l3 3M3 21l4-4"/><path d="M14 3h7v7"/></svg></div>
+          <h3>Decorating</h3>
+          <p>Painting and decorating, from a single room to a full house refurbishment.</p>
+        </article>
+        <article class="svc">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22V12M12 12C12 7 8 4 3 4c0 5 4 8 9 8zM12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/></svg></div>
+          <h3>Gardens &amp; groundwork</h3>
+          <p>Garden tidy-ups, concrete removal and gravel paths.</p>
+        </article>
+        <article class="svc">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12 12 5l9 7"/><path d="M5 12h14M7 16h10M9 20h6"/></svg></div>
+          <h3>Loft insulation</h3>
+          <p>Loft insulation fitted to keep the heat in.</p>
+        </article>
+      </div>
+      <p class="price-note"><b>Call for prices.</b> Every job is different, so Nick will talk it through and give you a quote.</p>
+    </div>
+  </section>
+
+  <section class="block reviews" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <div class="intro">
+        <p class="eyebrow">What customers say</p>
+        <h2 id="rev-h">57 reviews and counting</h2>
+        <p>A few words from customers' reviews on the Age UK Milton Keynes Trusted Traders scheme.</p>
+      </div>
+      <div class="quotes">
+        <figure class="q">
+          <blockquote>“A very reliable, trustworthy and kind man.”</blockquote>
+          <figcaption>Kitchen and bathroom work, Bletchley · Age UK MK review</figcaption>
+        </figure>
+        <figure class="q">
+          <blockquote>“Their work is exemplary.”</blockquote>
+          <figcaption>Fencing after a storm · Age UK MK review</figcaption>
+        </figure>
+        <figure class="q">
+          <blockquote>“Lovely family firm and reliable friendly service.”</blockquote>
+          <figcaption>Tap, door and bathroom leak, Milton Keynes · Age UK MK review</figcaption>
+        </figure>
+        <figure class="q">
+          <blockquote>“An absolute gem for us all.”</blockquote>
+          <figcaption>Soffits, fascias, guttering and decorating, Tattenhoe · Age UK MK review</figcaption>
+        </figure>
+        <figure class="q">
+          <blockquote>“Trustworthy efficient polite and friendly.”</blockquote>
+          <figcaption>Repair, Stony Stratford · Age UK MK review</figcaption>
+        </figure>
+        <figure class="q">
+          <blockquote>“He would not stop until he had finished.”</blockquote>
+          <figcaption>Mains water leak · Age UK MK review</figcaption>
+        </figure>
+      </div>
+      <p class="more"><a href="https://www.ageuk.org.uk/miltonkeynes/our-services/trusted-traders-scheme/reviews-of-bbs-ltd/" rel="noopener">Read all the reviews on Age UK Milton Keynes</a></p>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="intro">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-h">Simple from the first call</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Call Nick</h3><p>Tell him what needs doing, big or small. Several jobs can often be done in one visit.</p></div>
+        <div class="step"><h3>Get a quote</h3><p>He'll look at the job and give you a price before any work starts.</p></div>
+        <div class="step"><h3>Job done, tidily</h3><p>The work is finished properly and the mess is cleared away.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact" aria-labelledby="area-h" style="padding-top:0">
+    <div class="wrap area-grid">
+      <div>
+        <p class="eyebrow">Where we work</p>
+        <h2 id="area-h">Across Milton Keynes</h2>
+        <p style="color:var(--muted)">Customers have reviewed jobs in places including:</p>
+        <ul class="chips">
+          <li>Bletchley</li><li>Fenny Stratford</li><li>Stony Stratford</li><li>Tattenhoe</li>
+          <li>Emerson Valley</li><li>Bancroft</li><li>Walton Hall</li><li>Pennyland</li>
+        </ul>
+        <a class="btn btn-ghost" style="color:var(--forest)" href="https://www.google.com/maps/search/?api=1&amp;query=Milton+Keynes" rel="noopener">View the area on Google Maps</a>
+      </div>
+      <div class="contact-card">
+        <h2 style="font-size:1.8rem">Get in touch</h2>
+        <dl>
+          <dt>Phone</dt><dd><a href="tel:+447581187738">07581 187738</a></dd>
+          <dt>Ask for</dt><dd>Nick Bowden</dd>
+          <dt>Hours</dt><dd>Call to arrange a visit</dd>
+          <dt>Prices</dt><dd>Call for a quote</dd>
+        </dl>
+        <div class="cta-row">
+          <a class="btn btn-call" href="tel:+447581187738">Call 07581 187738</a>
+          <a class="btn btn-ghost" href="sms:+447581187738">Send a text</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Binzy Building Services Ltd · Registered in England, company no. 07753898</span>
+    <span>Demo concept by Przemyslaw Maslowski</span>
+  </div>
+</footer>
+
+</body>
+</html>
