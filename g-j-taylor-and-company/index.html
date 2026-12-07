@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#24332E">
+<title>G J Taylor &amp; Company Ltd — building, plastering and decorating, Toddington (demo)</title>
+<meta name="description" content="Demo website concept for G J Taylor &amp; Company Ltd, a family building, plastering and decorating business based in Toddington, Bedfordshire.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --plaster:#F3EEE6;
+    --card:#FBF8F3;
+    --ink:#1E2522;
+    --muted:#55605B;
+    --heritage:#24332E;
+    --sage:#7E9483;
+    --clay:#C46D4E;
+    --mustard:#D9A93F;
+    --dusk:#4D6A8A;
+    --line:#DCD4C7;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Public Sans",system-ui,sans-serif;font-size:1.0625rem;line-height:1.65;color:var(--ink);background:var(--plaster)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--clay);outline-offset:3px;border-radius:3px}
+  .wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+  h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:700;line-height:1.08;margin:0;letter-spacing:-.01em}
+  h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+  .kicker{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin:0 0 .7rem}
+
+  .demo-bar{background:var(--mustard);color:var(--ink);font-size:.9rem;font-weight:700;text-align:center;padding:.6rem 1.25rem;line-height:1.4}
+
+  header.top{background:var(--heritage);color:#fff}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;flex-wrap:wrap}
+  .brand{font-family:"Fraunces",serif;font-size:1.3rem;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:.65rem}
+  .brand-mark{display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;border:2px solid var(--mustard);border-radius:50%;font-size:.95rem;color:var(--mustard)}
+  .nav ul{list-style:none;display:flex;gap:1.25rem;margin:0;padding:0;font-size:.95rem;flex-wrap:wrap}
+  .nav ul a{text-decoration:none;opacity:.88}
+  .nav ul a:hover{opacity:1;text-decoration:underline}
+
+  .hero{background:var(--heritage);color:#fff;padding:3rem 0 4.5rem;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+  .hero h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:500}
+  .hero h1 em{font-style:italic;font-weight:700;color:var(--mustard)}
+  .hero p.lead{font-size:1.15rem;max-width:34rem;opacity:.92;margin:1.25rem 0 1.75rem}
+  .btns{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.35rem;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem}
+  .btn-main{background:var(--mustard);color:var(--ink)}
+  .btn-main:hover{background:#e7bb57}
+  .btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
+  .btn-ghost:hover{border-color:#fff}
+  .badges{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:2rem;font-size:.92rem;opacity:.9}
+  .badges span::before{content:"";display:inline-block;width:.55rem;height:.55rem;border-radius:50%;background:var(--mustard);margin-right:.5rem;vertical-align:middle}
+
+  /* paint-card stack */
+  .swatches{position:relative;height:22rem}
+  .chip{position:absolute;width:11rem;height:15rem;border-radius:10px;background:var(--card);box-shadow:0 18px 40px rgba(0,0,0,.28);padding:.7rem;display:flex;flex-direction:column;transition:transform .5s ease}
+  .chip i{display:block;flex:1;border-radius:6px}
+  .chip b{font-family:"Fraunces",serif;font-size:.95rem;color:var(--ink);padding:.55rem .2rem .1rem}
+  .chip small{font-size:.72rem;color:var(--muted);padding:0 .2rem}
+  .chip.c1{left:0;top:3.2rem;transform:rotate(-9deg)}
+  .chip.c1 i{background:linear-gradient(var(--sage) 0 33%,#9DB0A1 33% 66%,#BFCDC1 66%)}
+  .chip.c2{left:5.5rem;top:1rem;transform:rotate(3deg)}
+  .chip.c2 i{background:linear-gradient(var(--clay) 0 33%,#D58E73 33% 66%,#E8B9A5 66%)}
+  .chip.c3{left:11rem;top:4.5rem;transform:rotate(12deg)}
+  .chip.c3 i{background:linear-gradient(var(--dusk) 0 33%,#7790AB 33% 66%,#AEBFD1 66%)}
+  .swatches:hover .c1{transform:rotate(-13deg) translateX(-6px)}
+  .swatches:hover .c3{transform:rotate(16deg) translateX(6px)}
+
+  section{padding:4.5rem 0}
+  .intro{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:start}
+  .intro p{margin:0 0 1rem;color:var(--muted)}
+  .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem}
+  .stat strong{display:block;font-family:"Fraunces",serif;font-size:1.9rem;color:var(--heritage);line-height:1.1}
+  .stat span{font-size:.88rem;color:var(--muted)}
+
+  .services{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2rem}
+  .svc{border:1px solid var(--line);border-radius:12px;padding:1.4rem;background:var(--plaster);position:relative}
+  .svc::before{content:"";position:absolute;left:1.4rem;top:0;width:3rem;height:5px;border-radius:0 0 4px 4px;background:var(--accent,var(--sage))}
+  .svc h3{font-size:1.3rem;margin:.4rem 0 .5rem}
+  .svc p{margin:0;color:var(--muted);font-size:.98rem}
+  .svc:nth-child(2){--accent:var(--clay)}
+  .svc:nth-child(3){--accent:var(--dusk)}
+  .svc:nth-child(4){--accent:var(--mustard)}
+  .svc:nth-child(5){--accent:var(--clay)}
+  .svc:nth-child(6){--accent:var(--sage)}
+  .note{margin-top:1.5rem;font-size:.95rem;color:var(--muted)}
+
+  .reviews-head{display:flex;justify-content:space-between;align-items:end;gap:1.5rem;flex-wrap:wrap}
+  .score{display:flex;align-items:center;gap:.9rem}
+  .score strong{font-family:"Fraunces",serif;font-size:3rem;color:var(--heritage);line-height:1}
+  .score span{font-size:.92rem;color:var(--muted);max-width:14rem}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2rem}
+  blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--sage);border-radius:10px;padding:1.3rem 1.3rem 1.1rem}
+  blockquote:nth-child(2){border-left-color:var(--clay)}
+  blockquote:nth-child(3){border-left-color:var(--dusk)}
+  blockquote:nth-child(4){border-left-color:var(--mustard)}
+  blockquote:nth-child(5){border-left-color:var(--clay)}
+  blockquote:nth-child(6){border-left-color:var(--sage)}
+  blockquote p{font-family:"Fraunces",serif;font-size:1.15rem;line-height:1.35;margin:0 0 .8rem}
+  blockquote cite{font-style:normal;font-size:.85rem;color:var(--muted)}
+
+  .areas{background:var(--heritage);color:#fff}
+  .areas .kicker{color:var(--mustard)}
+  .area-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;margin-top:1.5rem}
+  .pills{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+  .pills li{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.35rem .85rem;font-size:.92rem}
+  table.hours{width:100%;border-collapse:collapse;font-size:1rem}
+  table.hours th,table.hours td{padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.18);text-align:left}
+  table.hours td{text-align:right}
+  .muted-light{opacity:.8;font-size:.95rem}
+
+  .contact{text-align:center}
+  .contact h2{max-width:40rem;margin:0 auto}
+  .contact p{color:var(--muted);max-width:36rem;margin:1rem auto 1.75rem}
+  .contact .btns{justify-content:center}
+  .contact .btn-ghost{border-color:var(--heritage);color:var(--heritage)}
+
+  footer{border-top:1px solid var(--line);padding:2rem 0;font-size:.88rem;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  @media (max-width:860px){
+    .hero-grid,.intro,.area-grid{grid-template-columns:1fr}
+    .swatches{height:19rem;max-width:22rem;margin:0 auto;width:100%}
+    .chip{width:9.5rem;height:13rem}
+    .chip.c2{left:30%}.chip.c3{left:auto;right:0}
+    .svc-grid,.quotes{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:560px){
+    .svc-grid,.quotes,.stat-row{grid-template-columns:1fr}
+    .nav ul{display:none}
+    section{padding:3.25rem 0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .chip{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar" role="note">Demo website. A concept prepared by Przemyslaw Maslowski for G J Taylor &amp; Company Ltd. This is not G J Taylor &amp; Company's official site.</div>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="brand-mark" aria-hidden="true">GJT</span>G J Taylor &amp; Company</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#areas">Areas &amp; hours</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker" style="color:var(--mustard)">Family business · 13 years</p>
+      <h1 id="hero-title">Building, plastering and <em>decorating</em>, done properly.</h1>
+      <p class="lead">G J Taylor &amp; Company is a family firm from Toddington, Bedfordshire. From a single room repaint to plastering, joinery and full refurbishments, Gary and the team look after the whole job.</p>
+      <div class="btns">
+        <a class="btn btn-main" href="tel:+447831866857">Call 07831 866857</a>
+        <a class="btn btn-ghost" href="#services">See what we do</a>
+      </div>
+      <div class="badges">
+        <span>Endorsed by Which? Trusted Traders</span>
+        <span>5.0 from 7 Which? reviews</span>
+        <span>Open Mon–Sat</span>
+      </div>
+    </div>
+    <div class="swatches" aria-hidden="true">
+      <div class="chip c1"><i></i><b>Prep</b><small>Plaster &amp; make good</small></div>
+      <div class="chip c2"><i></i><b>Build</b><small>Joinery &amp; fitting</small></div>
+      <div class="chip c3"><i></i><b>Finish</b><small>Paint &amp; decorate</small></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="about-title">
+  <div class="wrap intro">
+    <div>
+      <p class="kicker">About us</p>
+      <h2 id="about-title">One team for the whole job</h2>
+    </div>
+    <div>
+      <p>We're a family business that has been running for 13 years. Customers come back to us for everything from interior and exterior decorating to plastering, flooring, doors, kitchens and building work.</p>
+      <p>We only work with trade members who keep to our standards, so the finish is the same whoever is on site.</p>
+      <div class="stat-row">
+        <div class="stat"><strong>13</strong><span>years as a family business</span></div>
+        <div class="stat"><strong>5.0</strong><span>average on Which? Trusted Traders</span></div>
+        <div class="stat"><strong>100%</strong><span>of Which? reviewers recommend us</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services" aria-labelledby="svc-title">
+  <div class="wrap">
+    <p class="kicker">Services</p>
+    <h2 id="svc-title">What we can do for you</h2>
+    <div class="svc-grid">
+      <article class="svc"><h3>Painting &amp; decorating</h3><p>Interior and exterior decorating, from one room to a whole house, with careful prep first.</p></article>
+      <article class="svc"><h3>Plastering</h3><p>Plastering and making good, including repairs after water damage.</p></article>
+      <article class="svc"><h3>Building work</h3><p>General building services, remedial work and larger projects such as extensions.</p></article>
+      <article class="svc"><h3>Carpentry &amp; joinery</h3><p>Doors, storage, flooring and joinery, plus shop fitting and partitioning.</p></article>
+      <article class="svc"><h3>Kitchens &amp; tiling</h3><p>Kitchen installation and tiling to finish the room off.</p></article>
+      <article class="svc"><h3>Plumbing, electrics &amp; upkeep</h3><p>Shower installs, plumbing, electrical work and ongoing maintenance.</p></article>
+    </div>
+    <p class="note">Every job is different, so call for a quote.</p>
+  </div>
+</section>
+
+<section id="reviews" aria-labelledby="rev-title">
+  <div class="wrap">
+    <div class="reviews-head">
+      <div>
+        <p class="kicker">Reviews</p>
+        <h2 id="rev-title">What customers say</h2>
+      </div>
+      <div class="score"><strong>5.0</strong><span>from 7 reviews on Which? Trusted Traders, for service, quality and value</span></div>
+    </div>
+    <div class="quotes">
+      <blockquote><p>“Gary &amp; his team did another excellent job for us.”</p><cite>Which? Trusted Traders review</cite></blockquote>
+      <blockquote><p>“Reliable, hard working, prompt &amp; no messing about.”</p><cite>Which? Trusted Traders review</cite></blockquote>
+      <blockquote><p>“Honest..trustworthy..excellent workmanship.”</p><cite>Which? Trusted Traders review</cite></blockquote>
+      <blockquote><p>“They do work to a very good standard and are reliable.”</p><cite>Which? Trusted Traders review</cite></blockquote>
+      <blockquote><p>“The job was completed on time.”</p><cite>Which? Trusted Traders review</cite></blockquote>
+      <blockquote><p>“honest, reliable and approachable.”</p><cite>Which? Trusted Traders review</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas" aria-labelledby="areas-title">
+  <div class="wrap">
+    <p class="kicker">Where &amp; when</p>
+    <h2 id="areas-title">Areas we cover</h2>
+    <div class="area-grid">
+      <div>
+        <p class="muted-light">Based in <a href="https://www.google.com/maps/search/?api=1&amp;query=Toddington%2C+Bedfordshire" target="_blank" rel="noopener">Toddington, Bedfordshire</a>, working across:</p>
+        <ul class="pills">
+          <li>Toddington</li><li>Ampthill</li><li>Flitwick</li><li>Westoning</li><li>Harlington</li><li>Woburn</li><li>Silsoe</li><li>Barton-le-Clay</li><li>Bedfordshire</li><li>St Albans</li><li>Watford</li><li>Bushey</li><li>Radlett</li><li>Elstree</li><li>Borehamwood</li><li>North West London</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:1.35rem;margin-bottom:.6rem">Opening hours</h3>
+        <table class="hours">
+          <tbody>
+            <tr><th scope="row">Monday – Saturday</th><td>7:30am – 6:30pm</td></tr>
+            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <p class="kicker">Get a quote</p>
+    <h2 id="contact-title">Tell us about your project</h2>
+    <p>Call Gary to talk through the job and arrange a visit.</p>
+    <div class="btns">
+      <a class="btn btn-main" href="tel:+447831866857">Call 07831 866857</a>
+      <a class="btn btn-ghost" href="#services">Back to services</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© G J Taylor &amp; Company Ltd · Company no. 10081026</span>
+    <span>Demo concept by Przemyslaw Maslowski</span>
+  </div>
+</footer>
+
+</body>
+</html>

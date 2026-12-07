@@ -7,5 +7,6 @@ Demo websites for local businesses, served with GitHub Pages. Each business live
 - `kings-bin-cleaning/` – Kings Bin Cleaning Ltd, Leighton Buzzard
 - `rch-electrical-midlands/` – RCH Electrical (Midlands) Ltd, Milton Keynes
 - `binzy-building-services/` – Binzy Building Services Ltd (BBS), Milton Keynes
+- `g-j-taylor-and-company/` – G J Taylor & Company Ltd, Toddington, Bedfordshire
 
 All pages are marked as demos and set to `noindex`.
