@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#3A2A20">
+<title>Jamie Rickell Carpentry Ltd — carpentry and joinery, Milton Keynes (demo)</title>
+<meta name="description" content="Demo website concept for Jamie Rickell Carpentry Limited, carpentry and joinery in Milton Keynes, Bedfordshire and Buckinghamshire.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sawdust:#F5EEE3;
+    --card:#FFFBF5;
+    --ink:#24190F;
+    --muted:#5E5044;
+    --walnut:#3A2A20;
+    --oak:#C8925A;
+    --oak-light:#E3BE8E;
+    --pine:#2E4A3B;
+    --pencil:#D3482A;
+    --line:#E1D4C1;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Figtree",system-ui,sans-serif;font-size:1.0625rem;line-height:1.65;color:var(--ink);background:var(--sawdust)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--pencil);outline-offset:3px;border-radius:3px}
+  .wrap{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+  h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+  h2{font-size:clamp(1.85rem,4.2vw,2.7rem)}
+  .kicker{display:inline-flex;align-items:center;gap:.55rem;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--pencil);margin:0 0 .8rem}
+  .kicker::before{content:"";width:1.6rem;height:3px;background:var(--pencil);border-radius:2px}
+
+  .demo-bar{background:var(--oak-light);color:var(--ink);font-size:.9rem;font-weight:700;text-align:center;padding:.6rem 1.25rem;line-height:1.4}
+
+  /* Header */
+  header.top{background:var(--walnut);color:#fff}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+  .mark{width:2.6rem;height:2.6rem;border-radius:.5rem;background:
+      repeating-linear-gradient(100deg,rgba(0,0,0,.0) 0 6px,rgba(0,0,0,.12) 6px 7px),
+      linear-gradient(135deg,var(--oak-light),var(--oak));
+    display:grid;place-items:center;color:var(--walnut);font-family:"Young Serif",serif;font-size:1.05rem;box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+  .brand-name{font-family:"Young Serif",serif;font-size:1.2rem;line-height:1.1}
+  .brand-name small{display:block;font-family:"Figtree",sans-serif;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--oak-light);font-weight:700}
+  .nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;font-weight:600;font-size:.95rem}
+  .nav ul a{text-decoration:none;opacity:.88}
+  .nav ul a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+
+  /* Hero */
+  .hero{position:relative;background:var(--walnut);color:#fff;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:3.5rem 0 5.5rem}
+  .hero h1{font-size:clamp(2.4rem,6vw,4.1rem);letter-spacing:-.01em}
+  .hero h1 em{font-style:normal;color:var(--oak-light)}
+  .hero p.lead{font-size:1.15rem;color:#EADFD1;max-width:34rem;margin:1.2rem 0 1.8rem}
+  .btns{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.35rem;border-radius:.45rem;font-weight:800;text-decoration:none;font-size:1rem;transition:transform .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--pencil);color:#fff}
+  .btn-ghost{border:2px solid rgba(255,255,255,.5);color:#fff}
+  .btn-dark{background:var(--walnut);color:#fff}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:2rem;font-size:.95rem;color:#EADFD1}
+  .hero-facts strong{display:block;font-family:"Young Serif",serif;font-weight:400;font-size:1.6rem;color:#fff}
+
+  /* Timber board art */
+  .boards{position:relative;height:22rem;transform:rotate(-4deg)}
+  .board{position:absolute;left:0;right:0;height:4.4rem;border-radius:.35rem;
+    background:
+      radial-gradient(ellipse 22% 38% at 30% 50%,rgba(70,40,15,.35) 0 30%,transparent 32%),
+      radial-gradient(ellipse 14% 30% at 30% 50%,transparent 0 55%,rgba(70,40,15,.25) 57% 60%,transparent 62%),
+      repeating-linear-gradient(178deg,rgba(80,45,20,0) 0 7px,rgba(80,45,20,.16) 7px 8px,rgba(80,45,20,0) 8px 15px),
+      linear-gradient(90deg,var(--oak) 0%,var(--oak-light) 45%,var(--oak) 100%);
+    box-shadow:0 10px 24px rgba(0,0,0,.35),inset 0 -3px 0 rgba(0,0,0,.15)}
+  .board:nth-child(1){top:0;left:8%}
+  .board:nth-child(2){top:5.2rem;right:6%;filter:saturate(.85) brightness(.92);background-position:40% 0}
+  .board:nth-child(3){top:10.4rem;left:2%;right:12%;filter:brightness(1.05)}
+  .board:nth-child(4){top:15.6rem;left:14%;filter:saturate(.9) brightness(.88)}
+  .pencil{position:absolute;top:8.8rem;left:18%;width:62%;height:.85rem;border-radius:.2rem;transform:rotate(-14deg);
+    background:linear-gradient(90deg,var(--pencil) 0 82%,#E8C9A0 82% 95%,#2a2a2a 95%);box-shadow:0 6px 12px rgba(0,0,0,.35);z-index:2}
+  .ruler{position:absolute;left:0;right:0;bottom:0;height:2.4rem;background:#E8C84E;
+    background-image:
+      repeating-linear-gradient(90deg,var(--walnut) 0 2px,transparent 2px 60px),
+      repeating-linear-gradient(90deg,var(--walnut) 0 1px,transparent 1px 12px);
+    background-size:100% 100%,100% 45%;background-repeat:no-repeat;
+    border-top:3px solid #BFA035}
+
+  /* Sections */
+  section{padding:4.5rem 0}
+  .intro{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+  .intro p{color:var(--muted);margin:1rem 0 0}
+  .badge-card{background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:1.6rem;position:relative}
+  .badge-card .score{font-family:"Young Serif",serif;font-size:3.4rem;line-height:1;color:var(--pine)}
+  .badge-card .score small{font-size:1.2rem;color:var(--muted)}
+  .bars{display:grid;gap:.6rem;margin-top:1.2rem}
+  .bar{display:grid;grid-template-columns:8.5rem 1fr 2.4rem;gap:.6rem;align-items:center;font-size:.92rem}
+  .bar span.track{height:.5rem;border-radius:1rem;background:var(--line);overflow:hidden}
+  .bar span.fill{display:block;height:100%;background:var(--oak)}
+  .badge-card .note{font-size:.85rem;color:var(--muted);margin-top:1rem}
+
+  .services{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.2rem}
+  .svc{border:1px solid var(--line);border-radius:.7rem;padding:1.4rem 1.4rem 1.5rem;background:var(--sawdust);position:relative;overflow:hidden}
+  .svc::after{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:
+      repeating-linear-gradient(180deg,var(--oak) 0 10px,var(--oak-light) 10px 20px)}
+  .svc h3{font-size:1.3rem;margin-bottom:.45rem}
+  .svc p{margin:0;color:var(--muted);font-size:.98rem}
+  .price-note{margin-top:1.8rem;font-weight:700;color:var(--pine)}
+
+  .jobs-head{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}
+  .jobs{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;margin-top:2rem;counter-reset:job}
+  .job{display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1.2rem 1.3rem;border-radius:.7rem;background:var(--card);border:1px solid var(--line)}
+  .job::before{counter-increment:job;content:counter(job,decimal-leading-zero);font-family:"Young Serif",serif;font-size:1.5rem;color:var(--oak)}
+  .job h3{font-size:1.12rem;font-family:"Figtree",sans-serif;font-weight:800;margin-bottom:.2rem}
+  .job p{margin:0;color:var(--muted);font-size:.95rem}
+  .job .where{display:inline-block;margin-top:.45rem;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--pine)}
+
+  .quote{background:var(--pine);color:#fff}
+  .quote blockquote{margin:0;font-family:"Young Serif",serif;font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.25;max-width:50rem}
+  .quote blockquote::before{content:"\201C";display:block;font-size:4rem;line-height:.6;color:var(--oak-light)}
+  .quote cite{display:block;margin-top:1.2rem;font-style:normal;font-weight:700;color:#CFE0D5}
+
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:1.7rem}
+  .panel h3{font-size:1.4rem;margin-bottom:1rem}
+  table.hours{width:100%;border-collapse:collapse;font-size:1rem}
+  table.hours th,table.hours td{text-align:left;padding:.55rem 0;border-bottom:1px dashed var(--line)}
+  table.hours th{font-weight:600}
+  table.hours td{text-align:right;color:var(--muted)}
+  .areas{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0;padding:0;list-style:none}
+  .areas li{background:var(--sawdust);border:1px solid var(--line);border-radius:2rem;padding:.3rem .85rem;font-size:.92rem;font-weight:600}
+  .contact-list{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;gap:.8rem}
+  .contact-list li{display:flex;gap:.7rem;align-items:flex-start}
+  .contact-list svg{flex:none;margin-top:.2rem}
+
+  footer{background:var(--walnut);color:#D9CBB9;padding:2rem 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  @media (max-width:860px){
+    .hero-grid,.intro,.contact-grid{grid-template-columns:1fr}
+    .boards{height:15rem;max-width:26rem;margin:0 auto;width:100%}
+    .board{height:3rem}
+    .board:nth-child(2){top:3.6rem}.board:nth-child(3){top:7.2rem}.board:nth-child(4){top:10.8rem}
+    .pencil{top:6rem}
+    .svc-grid{grid-template-columns:1fr 1fr}
+    .jobs{grid-template-columns:1fr}
+    .nav ul{display:none}
+  }
+  @media (max-width:560px){
+    .svc-grid{grid-template-columns:1fr}
+    .hero-grid{padding:2.5rem 0 4.5rem}
+    .bar{grid-template-columns:7rem 1fr 2.2rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn{transition:none}
+    .btn:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar" role="note">Demo website. A concept prepared by Przemyslaw Maslowski for Jamie Rickell Carpentry Limited. This is not Jamie Rickell Carpentry's official site.</div>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Jamie Rickell Carpentry, home">
+      <span class="mark" aria-hidden="true">JR</span>
+      <span class="brand-name">Jamie Rickell<small>Carpentry Ltd</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Recent work</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title" style="padding:0">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker" style="color:var(--oak-light)">Carpentry &amp; joinery · Milton Keynes</p>
+        <h1 id="hero-title">Wardrobes, media walls and window frames, <em>made to measure.</em></h1>
+        <p class="lead">Jamie Rickell Carpentry Ltd brings 15 years of carpentry experience to homes across Milton Keynes, Bedfordshire and Buckinghamshire, from fitted bedrooms to garden structures.</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="tel:+447446894385">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call 07446 894385</a>
+          <a class="btn btn-ghost" href="#work">See recent work</a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>5.0</strong>on Which? Trusted Traders</div>
+          <div><strong>15 yrs</strong>in the carpentry industry</div>
+          <div><strong>100%</strong>of reviewers recommend</div>
+        </div>
+      </div>
+      <div class="boards" aria-hidden="true">
+        <div class="board"></div>
+        <div class="board"></div>
+        <div class="board"></div>
+        <div class="board"></div>
+        <div class="pencil"></div>
+      </div>
+    </div>
+    <div class="ruler" aria-hidden="true"></div>
+  </section>
+
+  <section aria-labelledby="about-title">
+    <div class="wrap intro">
+      <div>
+        <p class="kicker">About</p>
+        <h2 id="about-title">“Reliable and very competent”, in customers’ own words.</h2>
+        <p>Jamie Rickell Carpentry Limited is a Milton Keynes joinery business, endorsed by Which? Trusted Traders. Customers describe projects from new bi-fold doors and oak window frames to full conservatory and kitchen updates in an 1893 property.</p>
+        <p>Small repairs or whole-room projects: from replacing rotten window frames to building custom wardrobes.</p>
+      </div>
+      <div class="badge-card" id="reviews" aria-labelledby="score-title">
+        <p class="kicker" id="score-title">Which? Trusted Traders</p>
+        <div class="score">5.0 <small>from 9 reviews</small></div>
+        <div class="bars">
+          <div class="bar"><span>Customer service</span><span class="track"><span class="fill" style="width:100%"></span></span><span>5.0</span></div>
+          <div class="bar"><span>Quality</span><span class="track"><span class="fill" style="width:100%"></span></span><span>5.0</span></div>
+          <div class="bar"><span>Value</span><span class="track"><span class="fill" style="width:98%"></span></span><span>4.9</span></div>
+        </div>
+        <p class="note">100% of reviewers recommend Jamie Rickell Carpentry. Scores as shown on Which? Trusted Traders.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <p class="kicker">Services</p>
+      <h2 id="svc-title">What Jamie builds and fits</h2>
+      <div class="svc-grid">
+        <article class="svc"><h3>Fitted bedrooms &amp; wardrobes</h3><p>Built-in wardrobes and fitted bedroom furniture, made to suit the room.</p></article>
+        <article class="svc"><h3>Media walls &amp; panelling</h3><p>Feature walls, wall panelling and acoustic walls, including feature lighting.</p></article>
+        <article class="svc"><h3>Cabinet making</h3><p>Bespoke cabinets and joinery for kitchens, living rooms and utility rooms.</p></article>
+        <article class="svc"><h3>Windows, doors &amp; frames</h3><p>Replacement timber window frames and sills, internal doors and bi-fold doors with surrounds.</p></article>
+        <article class="svc"><h3>Gates, decking &amp; pergolas</h3><p>Garden structures in timber: gates, decks, pergolas and more.</p></article>
+        <article class="svc"><h3>Log cabins &amp; summer houses</h3><p>Outdoor rooms and summer houses, plus cladding, soffits and fascias.</p></article>
+      </div>
+      <p class="price-note">Every job is different: call for a quote.</p>
+    </div>
+  </section>
+
+  <section id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="jobs-head">
+        <div>
+          <p class="kicker">Recent work</p>
+          <h2 id="work-title">Jobs customers have reviewed</h2>
+        </div>
+        <a class="btn btn-dark" href="https://www.instagram.com/jamie_rickell_carpentry_ltd/" rel="noopener" target="_blank">See photos on Instagram</a>
+      </div>
+      <div class="jobs">
+        <article class="job"><div><h3>Acoustic wall with feature lighting</h3><p>A living-space feature wall, completed November 2026.</p><span class="where">Milton Keynes</span></div></article>
+        <article class="job"><div><h3>Utility room reconfiguration</h3><p>Boxing in a heat pump cylinder and pipework, working alongside an electrician and plumber.</p><span class="where">Milton Keynes</span></div></article>
+        <article class="job"><div><h3>Conservatory, kitchen &amp; wardrobes</h3><p>New window frames, sills and doors, plus custom wardrobes, in an 1893 property.</p><span class="where">Central Bedfordshire</span></div></article>
+        <article class="job"><div><h3>Oak window and door frame</h3><p>A new oak frame with a double-glazed window and glazed door.</p><span class="where">Milton Keynes</span></div></article>
+        <article class="job"><div><h3>Bi-fold lounge doors</h3><p>Bi-fold doors fitted with a new surround.</p><span class="where">Milton Keynes</span></div></article>
+        <article class="job"><div><h3>Garage and exterior timber</h3><p>Garage roof repairs, timber soffit, fascia and guttering, and dormer cladding.</p><span class="where">Milton Keynes</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" aria-label="Customer review">
+    <div class="wrap">
+      <blockquote>Jamie did a fantastic job on our acoustic wall with feature lighting.</blockquote>
+      <cite>Which? Trusted Traders review, November 2026</cite>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div class="panel">
+        <p class="kicker">Get in touch</p>
+        <h2 id="contact-title" style="margin-bottom:1.2rem">Tell Jamie about your project</h2>
+        <ul class="contact-list">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D3482A" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><a href="tel:+447446894385"><strong>07446 894385</strong></a></span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D3482A" stroke-width="2.2" aria-hidden="true"><path d="M12 22s7-6.1 7-12a7 7 0 0 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Wavendon Gate, Milton Keynes MK7</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D3482A" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg><span><a href="https://www.instagram.com/jamie_rickell_carpentry_ltd/" rel="noopener" target="_blank">@jamie_rickell_carpentry_ltd</a></span></li>
+        </ul>
+        <div class="btns">
+          <a class="btn btn-primary" href="tel:+447446894385">Call for a quote</a>
+          <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Wavendon+Gate+Milton+Keynes+MK7" rel="noopener" target="_blank">Directions</a>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Opening hours</h3>
+        <table class="hours">
+          <tbody>
+            <tr><th scope="row">Monday</th><td>08:00 – 17:00</td></tr>
+            <tr><th scope="row">Tuesday</th><td>08:00 – 17:00</td></tr>
+            <tr><th scope="row">Wednesday</th><td>08:00 – 17:00</td></tr>
+            <tr><th scope="row">Thursday</th><td>08:00 – 17:00</td></tr>
+            <tr><th scope="row">Friday</th><td>08:00 – 17:00</td></tr>
+            <tr><th scope="row">Saturday</th><td>Closed</td></tr>
+            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <h3 style="margin-top:1.6rem;margin-bottom:0">Areas covered</h3>
+        <ul class="areas">
+          <li>Milton Keynes</li>
+          <li>Bedfordshire</li>
+          <li>Buckinghamshire</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Jamie Rickell Carpentry Limited · Company no. 10837995</span>
+    <span>Demo concept by Przemyslaw Maslowski</span>
+  </div>
+</footer>
+
+</body>
+</html>
