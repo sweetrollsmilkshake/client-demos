@@ -10,5 +10,6 @@ Demo websites for local businesses, served with GitHub Pages. Each business live
 - `g-j-taylor-and-company/` – G J Taylor & Company Ltd, Toddington, Bedfordshire
 - `jamie-rickell-carpentry/` – Jamie Rickell Carpentry Limited, Milton Keynes
 - `living-and-mobility-care/` – Living and Mobility Care Ltd, stairlifts and mobility aids, Milton Keynes area
+- `pdl-builders/` – P D L Builders Limited, domestic builders, Leighton Buzzard
 
 All pages are marked as demos and set to `noindex`.
