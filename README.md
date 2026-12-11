@@ -11,5 +11,6 @@ Demo websites for local businesses, served with GitHub Pages. Each business live
 - `jamie-rickell-carpentry/` – Jamie Rickell Carpentry Limited, Milton Keynes
 - `living-and-mobility-care/` – Living and Mobility Care Ltd, stairlifts and mobility aids, Milton Keynes area
 - `pdl-builders/` – P D L Builders Limited, domestic builders, Leighton Buzzard
+- `g-rosser-heating/` – G.Rosser Heating Ltd, gas, heating and plumbing, Milton Keynes
 
 All pages are marked as demos and set to `noindex`.
