@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#123B34">
+<title>Steve Farmer Plumbing &amp; Heating Ltd, Northampton (demo)</title>
+<meta name="description" content="Demo website concept for Steve Farmer Plumbing & Heating Ltd, plumbing, heating, boilers, kitchens and bathrooms in Northampton and nearby villages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6F1E7;
+    --paper-2:#EDE5D6;
+    --card:#FFFDF8;
+    --ink:#1B2623;
+    --muted:#55615D;
+    --line:#D9CFBD;
+    --bottle:#123B34;
+    --bottle-2:#1C4F46;
+    --copper:#B8642E;
+    --copper-2:#D98A4E;
+    --copper-soft:#F3DCC8;
+    --water:#3F8F86;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:1.0625rem;line-height:1.65}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--copper-2);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+  h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05;margin:0;letter-spacing:-.015em}
+  h2{font-size:clamp(1.9rem,4.5vw,2.9rem);font-weight:800}
+  h3{font-size:1.3rem;font-weight:600}
+  .kicker{font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--copper);margin:0 0 .8rem;display:flex;align-items:center;gap:.6rem}
+  .kicker::before{content:"";width:1.6rem;height:4px;border-radius:2px;background:var(--copper)}
+
+  .demo-bar{background:var(--copper-soft);color:var(--bottle);border-bottom:1px solid var(--line);font-size:.9rem;font-weight:700;text-align:center;padding:.6rem 1.25rem;line-height:1.4}
+
+  /* header */
+  .top{background:var(--bottle);color:#fff}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+  .mark{width:2.8rem;height:2.8rem;border-radius:50%;background:var(--copper);display:grid;place-items:center;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.05rem;color:#fff;box-shadow:inset 0 -4px 0 rgba(0,0,0,.18)}
+  .brand b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.1rem;line-height:1.1}
+  .brand small{display:block;font-size:.78rem;opacity:.75;letter-spacing:.04em}
+  .nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;font-size:.95rem}
+  .nav ul a{text-decoration:none;opacity:.85}
+  .nav ul a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.85rem 1.35rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-copper{background:var(--copper);color:#fff}
+  .btn-copper:hover{background:#A3561F}
+  .btn-ghost{border-color:currentColor}
+  .btn svg{width:1.1rem;height:1.1rem}
+
+  /* hero */
+  .hero{background:var(--bottle);color:#fff;position:relative;overflow:hidden;padding:3.5rem 0 4.5rem}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+  .hero h1{font-size:clamp(2.5rem,6.4vw,4.4rem);font-weight:800}
+  .hero h1 em{font-style:normal;color:var(--copper-2)}
+  .hero p.lead{font-size:1.15rem;max-width:34rem;opacity:.9;margin:1.25rem 0 1.75rem}
+  .hero .ctas{display:flex;flex-wrap:wrap;gap:.75rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.75rem;padding:0;list-style:none}
+  .chips li{font-size:.85rem;padding:.35rem .8rem;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
+  .pipes{width:100%;height:auto;max-width:30rem;justify-self:center}
+  .pipes .run{fill:none;stroke:var(--copper-2);stroke-width:14;stroke-linecap:round;stroke-linejoin:round}
+  .pipes .run.cold{stroke:var(--water)}
+  .pipes .joint{fill:var(--copper)}
+  .pipes .joint.cold{fill:#2E736B}
+  .pipes .flow{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-dasharray:4 22;opacity:.6;animation:flow 2.4s linear infinite}
+  .pipes .valve{fill:var(--paper);stroke:var(--bottle);stroke-width:3}
+  @keyframes flow{to{stroke-dashoffset:-52}}
+
+  /* sections */
+  section{padding:4.5rem 0}
+  .intro{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+  .intro p{color:var(--muted);margin:0 0 1rem}
+  .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.25rem}
+  .fact b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.9rem;color:var(--bottle);line-height:1.1}
+  .fact span{font-size:.92rem;color:var(--muted)}
+
+  .services{background:var(--paper-2)}
+  .svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;margin-top:2rem}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:1.1rem;padding:1.6rem;position:relative;overflow:hidden}
+  .svc::after{content:"";position:absolute;right:-1.5rem;top:-1.5rem;width:5rem;height:5rem;border:10px solid var(--copper-soft);border-radius:50%}
+  .svc h3{display:flex;align-items:center;gap:.6rem;margin-bottom:.75rem}
+  .svc h3 i{width:.8rem;height:.8rem;border-radius:50%;background:var(--copper);display:inline-block}
+  .svc ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.45rem}
+  .svc li{font-size:.9rem;background:var(--paper);border:1px solid var(--line);border-radius:.5rem;padding:.25rem .6rem}
+  .note{margin-top:1.5rem;color:var(--muted);font-size:.95rem}
+
+  .how ol{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;counter-reset:step}
+  .how li{counter-increment:step;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--copper);border-radius:1rem;padding:1.4rem}
+  .how li::before{content:"0" counter(step);display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.6rem;color:var(--copper);margin-bottom:.4rem}
+  .how li p{margin:.4rem 0 0;color:var(--muted);font-size:.95rem}
+
+  .areas{background:var(--bottle);color:#fff}
+  .areas .kicker{color:var(--copper-2)}
+  .areas .kicker::before{background:var(--copper-2)}
+  .area-list{display:flex;flex-wrap:wrap;gap:.75rem;margin:2rem 0 0;padding:0;list-style:none}
+  .area-list li{font-family:"Bricolage Grotesque",sans-serif;font-size:1.2rem;padding:.6rem 1.1rem;border-radius:.75rem;background:var(--bottle-2);border:1px solid rgba(255,255,255,.15)}
+  .areas p{opacity:.85;max-width:40rem}
+
+  .contact-card{background:var(--card);border:1px solid var(--line);border-radius:1.4rem;padding:2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+  .contact-card p{color:var(--muted)}
+  .contact-card dl{margin:0;display:grid;gap:.9rem}
+  .contact-card dt{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--copper);font-weight:700}
+  .contact-card dd{margin:.1rem 0 0;font-weight:600}
+  .contact-card .ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+  .contact-card .btn-ghost{color:var(--bottle)}
+
+  footer{padding:2rem 0 3rem;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+
+  .callbar{display:none}
+  @media (max-width:860px){
+    .hero-grid,.intro,.contact-card{grid-template-columns:1fr}
+    .pipes{max-width:22rem}
+    .svc-grid,.how ol{grid-template-columns:1fr}
+    .nav ul,.nav>.btn{display:none}
+    .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--bottle);padding:.7rem 1rem;box-shadow:0 -4px 16px rgba(0,0,0,.2)}
+    .callbar .btn{flex:1}
+    body{padding-bottom:4.5rem}
+  }
+  @media (max-width:420px){.facts{grid-template-columns:1fr}}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar" role="note">Demo website. A concept prepared by Przemyslaw Maslowski for Steve Farmer Plumbing &amp; Heating Ltd. This is not Steve Farmer Plumbing &amp; Heating's official site.</div>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Steve Farmer Plumbing and Heating, home">
+      <span class="mark" aria-hidden="true">SF</span>
+      <span><b>Steve Farmer</b><small>Plumbing &amp; Heating Ltd</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#areas">Areas</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-copper" href="tel:+447970488785">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      07970 488785
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker" style="color:var(--copper-2)">Northampton plumbing &amp; heating</p>
+        <h1 id="hero-title">Warm homes, <em>sound pipes</em>, done properly.</h1>
+        <p class="lead">A long-established Northampton plumbing and heating firm with a team of multi-skilled engineers. Boilers, radiators, bathrooms, kitchens and whole-house refurbishment.</p>
+        <div class="ctas">
+          <a class="btn btn-copper" href="tel:+447970488785">Call 07970 488785</a>
+          <a class="btn btn-ghost" href="#services">See services</a>
+        </div>
+        <ul class="chips" aria-label="Credentials">
+          <li>Gas Safe registered</li>
+          <li>NVQ qualified</li>
+          <li>Fully insured</li>
+          <li>Limited company since 2012</li>
+        </ul>
+      </div>
+      <svg class="pipes" viewBox="0 0 400 360" role="img" aria-label="Illustration of hot and cold copper pipework">
+        <path class="run" d="M30 60 H200 a40 40 0 0 1 40 40 V220 a40 40 0 0 0 40 40 H370"/>
+        <path class="flow" d="M30 60 H200 a40 40 0 0 1 40 40 V220 a40 40 0 0 0 40 40 H370"/>
+        <path class="run cold" d="M30 130 H150 a30 30 0 0 1 30 30 V300 H370"/>
+        <path class="flow" d="M30 130 H150 a30 30 0 0 1 30 30 V300 H370" style="animation-duration:3.2s"/>
+        <rect class="joint" x="96" y="48" width="18" height="24" rx="4"/>
+        <rect class="joint" x="228" y="150" width="24" height="18" rx="4"/>
+        <rect class="joint" x="318" y="248" width="18" height="24" rx="4"/>
+        <rect class="joint cold" x="74" y="118" width="18" height="24" rx="4"/>
+        <rect class="joint cold" x="168" y="230" width="24" height="18" rx="4"/>
+        <circle class="valve" cx="240" cy="100" r="15"/>
+        <path d="M232 100h16M240 92v16" stroke="#123B34" stroke-width="3" stroke-linecap="round"/>
+        <circle class="valve" cx="270" cy="300" r="15"/>
+        <path d="M262 300h16" stroke="#123B34" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <section aria-labelledby="about-title">
+    <div class="wrap intro">
+      <div>
+        <p class="kicker">About the firm</p>
+        <h2 id="about-title">One call for plumbing, heating and the rooms around them.</h2>
+      </div>
+      <div>
+        <p>Steve Farmer Plumbing &amp; Heating Ltd covers plumbing, heating, kitchens, bathrooms and whole-house refurbishment across Northampton and the villages to the west of town.</p>
+        <p>The team is Gas Safe registered, NVQ qualified and fully insured, so one firm can look after your boiler, your radiators and your new bathroom.</p>
+        <div class="facts">
+          <div class="fact"><b>2012</b><span>Registered as a limited company</span></div>
+          <div class="fact"><b>Gas Safe</b><span>Registered engineers</span></div>
+          <div class="fact"><b>NVQ</b><span>Qualified and fully insured</span></div>
+          <div class="fact"><b>Team</b><span>Several multi-skilled engineers</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <p class="kicker">Services</p>
+      <h2 id="svc-title">What we can help with</h2>
+      <div class="svc-grid">
+        <article class="svc">
+          <h3><i aria-hidden="true"></i>Heating &amp; boilers</h3>
+          <ul>
+            <li>Gas boilers</li><li>Electric boilers</li><li>Oil-fired boilers</li><li>Radiators</li><li>Underfloor heating (water)</li><li>Gas fires</li><li>Gas ovens, hobs and stoves</li>
+          </ul>
+        </article>
+        <article class="svc">
+          <h3><i aria-hidden="true"></i>Plumbing</h3>
+          <ul>
+            <li>Plumbing repairs and maintenance</li><li>Kitchen and WC plumbing</li><li>Electric and power showers</li><li>Water tanks and immersion heaters</li><li>Guttering and rainwater pipes</li><li>Sprinkler systems</li>
+          </ul>
+        </article>
+        <article class="svc">
+          <h3><i aria-hidden="true"></i>Bathrooms &amp; kitchens</h3>
+          <ul>
+            <li>Bathroom installation</li><li>Bathroom plumbing</li><li>Kitchen plumbing</li><li>Whole-house refurbishment</li>
+          </ul>
+        </article>
+        <article class="svc">
+          <h3><i aria-hidden="true"></i>Lower-carbon heating</h3>
+          <ul>
+            <li>Air source heat pumps</li><li>Solar heating</li>
+          </ul>
+        </article>
+      </div>
+      <p class="note">Prices depend on the job, so call for a quote.</p>
+    </div>
+  </section>
+
+  <section class="how" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="kicker">How it works</p>
+      <h2 id="how-title">Simple from the first call</h2>
+      <ol>
+        <li><h3>Call or message</h3><p>Tell us what's wrong or what you're planning, from a dripping tap to a new bathroom.</p></li>
+        <li><h3>We take a look</h3><p>An engineer checks the job and talks you through the options.</p></li>
+        <li><h3>Job done</h3><p>The work is carried out by qualified, insured engineers.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="areas" id="areas" aria-labelledby="areas-title">
+    <div class="wrap">
+      <p class="kicker">Areas covered</p>
+      <h2 id="areas-title">Based in Northampton</h2>
+      <p>Working across Northampton and nearby villages, including:</p>
+      <ul class="area-list">
+        <li>Northampton</li><li>Kislingbury</li><li>Harpole</li><li>Bugbrooke</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-card">
+        <div>
+          <p class="kicker">Get in touch</p>
+          <h2 id="contact-title">Need a plumber or heating engineer?</h2>
+          <p>Call to talk through the job and arrange a visit.</p>
+          <div class="ctas">
+            <a class="btn btn-copper" href="tel:+447970488785">Call 07970 488785</a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Steve+Farmer+Plumbing+%26+Heating+Northampton" target="_blank" rel="noopener">Find us on Google Maps</a>
+          </div>
+        </div>
+        <dl>
+          <div><dt>Phone</dt><dd><a href="tel:+447970488785">07970 488785</a></dd></div>
+          <div><dt>Based in</dt><dd>Northampton, Northamptonshire</dd></div>
+          <div><dt>Company</dt><dd>Steve Farmer Plumbing &amp; Heating Ltd</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; Steve Farmer Plumbing &amp; Heating Ltd. Demo concept, not the official website.</span>
+    <span>Concept by Przemyslaw Maslowski</span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-copper" href="tel:+447970488785">Call 07970 488785</a></div>
+
+</body>
+</html>

@@ -12,5 +12,6 @@ Demo websites for local businesses, served with GitHub Pages. Each business live
 - `living-and-mobility-care/` – Living and Mobility Care Ltd, stairlifts and mobility aids, Milton Keynes area
 - `pdl-builders/` – P D L Builders Limited, domestic builders, Leighton Buzzard
 - `g-rosser-heating/` – G.Rosser Heating Ltd, gas, heating and plumbing, Milton Keynes
+- `steve-farmer-plumbing-and-heating/` – Steve Farmer Plumbing & Heating Ltd, plumbing and heating, Northampton
 
 All pages are marked as demos and set to `noindex`.
