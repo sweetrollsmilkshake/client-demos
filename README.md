@@ -13,5 +13,6 @@ Demo websites for local businesses, served with GitHub Pages. Each business live
 - `pdl-builders/` – P D L Builders Limited, domestic builders, Leighton Buzzard
 - `g-rosser-heating/` – G.Rosser Heating Ltd, gas, heating and plumbing, Milton Keynes
 - `steve-farmer-plumbing-and-heating/` – Steve Farmer Plumbing & Heating Ltd, plumbing and heating, Northampton
+- `darren-osborne-decorators/` – Darren Osborne Decorators Ltd, painting and decorating, Olney
 
 All pages are marked as demos and set to `noindex`.
