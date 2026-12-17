@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Infinity Electrical Contractors | Electricians, Northampton and Daventry (demo)</title>
+<meta name="description" content="Demo website concept for Infinity Electrical Contractors Ltd, electricians covering Northampton and Daventry.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23fff'/%3E%3Cpath d='M16 16c-4-6-11-6-11 0s7 6 11 0 11-6 11 0-7 6-11 0z' fill='none' stroke='%231557B0' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Unbounded:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--page:#E6ECEA;--plate:#FFFFFF;--ink:#1B2024;--muted:#4C565C;--line:#C3CECB;
+--live:#7B4526;--neutral:#1557B0;--neutral-deep:#0F4287;--earth:#3E8E3A;--earth-y:#F2D22E;
+--display:"Unbounded",system-ui,sans-serif;--body:"Figtree",system-ui,sans-serif;--r:9px;--gap:clamp(3.5rem,8vw,6.5rem)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+h1,h2,h3,p,dl,dd,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:var(--neutral)}
+:focus-visible{outline:3px solid var(--neutral);outline-offset:3px;border-radius:4px}
+.wrap{width:min(100% - 2.5rem,70rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;background:#fff;padding:.75rem 1rem;z-index:5}
+.skip:focus{left:1rem;top:1rem}
+.demo-bar{background:var(--ink);color:#fff;font-size:.875rem;line-height:1.45;text-align:center;padding:.65rem 1.25rem}
+h1,h2{font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.14;text-wrap:balance}
+h2{font-size:clamp(1.5rem,3.4vw,2.25rem)}
+.top{padding-block:1.1rem}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.brand{font:500 1rem/1.25 var(--display);color:var(--ink);text-decoration:none}
+.brand span{display:block;font:400 .875rem var(--body);color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:.6rem 1.25rem;border-radius:var(--r);border:2px solid var(--neutral);background:var(--neutral);color:#fff;font:700 1.0625rem var(--body);text-decoration:none;cursor:pointer;transition:background-color .15s}
+.btn:hover{background:var(--neutral-deep);border-color:var(--neutral-deep)}
+.btn.alt{background:transparent;color:var(--neutral)}
+.btn.alt:hover{background:#fff}
+.hero{padding-top:clamp(1.5rem,5vw,3.5rem);overflow:hidden}
+.hero-copy{display:grid;gap:1.5rem 3rem}
+h1{font-size:clamp(1.65rem,4.6vw,3.25rem)}
+.hero-copy p{font-size:1.1875rem;max-width:34rem}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+.loop{display:block;width:100%;height:auto;margin-block:clamp(1.5rem,4vw,2.5rem) 0;overflow:visible}
+.w{fill:none;stroke-width:11;stroke-linecap:round;stroke-linejoin:round}
+.l{stroke:var(--live)}.n{stroke:#2A78D6}.e{stroke:var(--earth)}
+.ey{stroke:var(--earth-y);stroke-width:11;stroke-linecap:butt;stroke-dasharray:16 16}
+.case{fill:none;stroke:var(--page);stroke-width:60}
+.pl{fill:#fff;stroke:#B4C0BD;stroke-width:1.5}.sl{fill:#2A3136}.rk{fill:#DDE4E2;stroke:#93A19E;stroke-width:1.2}.dr{fill:#2A3136}.mn{fill:#C8352B}
+.facts{background:var(--plate);margin-top:clamp(2rem,5vw,3.5rem)}
+.facts dl{display:grid;gap:1.5rem 3rem;padding-block:2rem}
+.facts dt{font-weight:700;font-size:1.125rem}
+.facts dd{color:var(--muted);max-width:26rem}
+section{padding-top:var(--gap)}
+.intro{max-width:38rem;margin-top:.9rem;color:var(--muted)}
+.fault{display:grid;gap:1.5rem;margin-top:2rem}
+.pick{display:grid;gap:.5rem}
+.pick button{text-align:left;min-height:3.25rem;padding:.75rem 1.1rem;border:1.5px solid var(--line);border-radius:var(--r);background:transparent;font:600 1.0625rem/1.35 var(--body);color:var(--ink);cursor:pointer}
+.pick button:hover{background:#F3F6F5}
+.pick button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.ans{background:var(--plate);border-radius:var(--r);padding:clamp(1.25rem,3vw,2rem)}
+.ans+.ans{margin-top:1rem}
+.ans h3{font-size:1.3125rem;line-height:1.3}
+.ans ol{list-style:decimal;padding-left:1.35rem;display:grid;gap:.6rem;margin-top:1rem;max-width:38rem}
+.js .ans{margin:0}.js .ans[hidden]{display:none}
+.note{font-size:.9375rem;color:var(--muted);margin-top:1.25rem}
+.job{background:var(--plate);margin-top:var(--gap);padding-block:clamp(3rem,7vw,5rem)}
+.job .wrap{display:grid;gap:2.5rem 4rem}
+form{display:grid;gap:1.1rem}
+label{font-weight:600;display:block;margin-bottom:.35rem}
+select,textarea{width:100%;font:400 1.0625rem/1.5 var(--body);color:var(--ink);background:#F3F6F5;border:1.5px solid #7C8A87;border-radius:var(--r);padding:.7rem .85rem;min-height:3rem}
+textarea{min-height:7rem;resize:vertical}
+.two{display:grid;gap:1.1rem}
+.svc{display:grid;margin-top:2rem;border-top:1.5px solid var(--ink)}
+.svc li{display:grid;gap:.15rem 2rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.svc b{font-size:1.1875rem}
+.svc span{color:var(--muted)}
+.tag{display:inline-block;margin-top:1.1rem;background:var(--earth-y);color:var(--ink);font-weight:600;font-size:.9375rem;padding:.5rem .85rem;border-radius:var(--r)}
+footer{background:var(--ink);color:#fff;margin-top:var(--gap);padding-block:clamp(3rem,7vw,4.5rem) 2rem}
+footer h2{max-width:18ch}
+.nums{display:grid;gap:1rem 3rem;margin-top:2rem}
+.nums a{color:#fff;font:400 clamp(1.25rem,3vw,1.75rem)/1.3 var(--display);text-decoration-thickness:1px;text-underline-offset:.25em;white-space:nowrap}
+.nums span{display:block;color:#B9C4C8;font-size:.9375rem}
+.legal{margin-top:3rem;padding-top:1.5rem;border-top:1px solid #454F55;color:#B9C4C8;font-size:.9375rem;display:grid;gap:.5rem}
+.legal a{color:#fff}
+footer :focus-visible{outline-color:var(--earth-y)}
+@media(min-width:40rem){.two{grid-template-columns:1fr 1fr}.nums{grid-template-columns:repeat(2,max-content)}.svc li{grid-template-columns:minmax(14rem,2fr) 3fr;align-items:baseline}.facts dl{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:60rem){.hero-copy{grid-template-columns:7fr 4fr;align-items:end}.fault{grid-template-columns:5fr 8fr;align-items:start}.job .wrap{grid-template-columns:5fr 7fr}}
+@media(prefers-reduced-motion:no-preference){
+.run .w:not(.ey){stroke-dasharray:100;animation:lay 1.5s cubic-bezier(.5,0,.2,1) both}
+.run .ey,.case,.over{animation:show .3s 1.35s both}
+@keyframes lay{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes show{from{opacity:0}}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar" role="note">Demo website. A concept prepared by Przemyslaw Maslowski for Infinity Electrical Contractors Ltd. This is not Infinity Electrical Contractors' official site.</div>
+<header class="top"><div class="wrap">
+<a class="brand" href="#top">Infinity Electrical Contractors<span>Northampton and Daventry</span></a>
+<a class="btn" href="tel:+447919074466">Call 07919 074466</a>
+</div></header>
+<main id="main">
+<div class="hero"><div class="wrap">
+<div class="hero-copy">
+<h1>Electricians for Northampton and Daventry</h1>
+<div><p>Got a fault, a repair or a new installation in mind? Call, or send the details by text.</p>
+<div class="acts"><a class="btn" href="#job">Describe your job</a><a class="btn alt" href="#fault">Power gone off?</a></div></div>
+</div>
+<svg class="loop" viewBox="-30 0 1060 400" role="img" aria-label="Drawing of a ring circuit laid out as an infinity loop, leaving a fuse box, passing sockets and a light switch, and returning"><g class="run"><path class="w l" pathLength="100" d="M955.0 200.0L953.7 220.6L950.0 240.9L943.8 260.4L935.4 278.9L924.9 296.2L912.6 311.9L898.8 325.9L883.8 338.1L867.8 348.5L851.0 357.0L833.8 363.7L816.3 368.6L798.8 371.9L781.4 373.6L764.2 373.9L747.3 372.8L730.9 370.6L714.9 367.3L699.4 363.1L684.5 358.1L670.1 352.3L656.2 345.9L642.8 339.0L629.9 331.6L617.5 323.8L605.5 315.6L594.0 307.2L582.8 298.5L572.0 289.7L561.5 280.6L551.3 271.5L541.3 262.2L531.5 252.9L521.9 243.5L512.5 234.1L503.2 224.6L493.9 215.2L484.7 205.8L475.5 196.4L466.2 187.1L457.0 177.8L447.6 168.7L438.1 159.6L428.5 150.7L418.7 141.9L408.7 133.3L398.5 124.9L388.0 116.8L377.2 108.9L366.1 101.3L354.6 94.1L342.8 87.3L330.6 81.0L318.1 75.3L305.1 70.1L291.8 65.6L278.1 61.9L264.1 59.0L249.7 57.0L235.1 56.1L220.3 56.4L205.4 57.8L190.5 60.6L175.7 64.8L161.2 70.4L147.2 77.5L133.8 86.2L121.3 96.3L109.9 107.9L99.8 120.9L91.2 135.1L84.2 150.4L79.1 166.4L76.0 183.1L75.0 200.0L76.0 216.9L79.1 233.6L84.2 249.6L91.2 264.9L99.8 279.1L109.9 292.1L121.3 303.7L133.8 313.8L147.2 322.5L161.2 329.6L175.7 335.2L190.5 339.4L205.4 342.2L220.3 343.6L235.1 343.9L249.7 343.0L264.1 341.0L278.1 338.1L291.8 334.4L305.1 329.9L318.1 324.7L330.6 319.0L342.8 312.7L354.6 305.9L366.1 298.7L377.2 291.1L388.0 283.2L398.5 275.1L408.7 266.7L418.7 258.1L428.5 249.3L438.1 240.4L447.6 231.3L457.0 222.2L466.2 212.9L475.5 203.6L484.7 194.2L493.9 184.8L503.2 175.4L512.5 165.9L521.9 156.5L531.5 147.1L541.3 137.8L551.3 128.5L561.5 119.4L572.0 110.3L582.8 101.5L594.0 92.8L605.5 84.4L617.5 76.2L629.9 68.4L642.8 61.0L656.2 54.1L670.1 47.7L684.5 41.9L699.4 36.9L714.9 32.7L730.9 29.4L747.3 27.2L764.2 26.1L781.4 26.4L798.8 28.1L816.3 31.4L833.8 36.3L851.0 43.0L867.8 51.5L883.8 61.9L898.8 74.1L912.6 88.1L924.9 103.8L935.4 121.1L943.8 139.6L950.0 159.1L953.7 179.4Z"/><path class="w e" pathLength="100" d="M940.0 200.0L938.8 218.8L935.4 237.2L929.8 255.0L922.1 271.9L912.6 287.6L901.4 302.0L888.7 314.8L875.0 326.0L860.3 335.5L844.9 343.3L829.1 349.5L812.9 354.0L796.7 357.0L780.6 358.6L764.6 358.9L748.8 357.9L733.4 355.8L718.4 352.7L703.8 348.8L689.7 344.0L676.0 338.5L662.8 332.4L650.0 325.8L637.6 318.7L625.7 311.2L614.2 303.4L603.0 295.2L592.2 286.8L581.6 278.2L571.4 269.4L561.4 260.4L551.6 251.3L542.0 242.1L532.5 232.8L523.1 223.5L513.8 214.1L504.6 204.7L495.4 195.3L486.2 185.9L476.9 176.5L467.5 167.2L458.0 157.9L448.4 148.7L438.6 139.6L428.6 130.6L418.4 121.8L407.8 113.2L397.0 104.8L385.8 96.6L374.3 88.8L362.4 81.3L350.0 74.2L337.2 67.6L324.0 61.5L310.3 56.0L296.2 51.2L281.6 47.3L266.6 44.2L251.2 42.1L235.4 41.1L219.4 41.4L203.3 43.0L187.1 46.0L170.9 50.5L155.1 56.7L139.7 64.5L125.0 74.0L111.3 85.2L98.6 98.0L87.4 112.4L77.9 128.1L70.2 145.0L64.6 162.8L61.2 181.2L60.0 200.0L61.2 218.8L64.6 237.2L70.2 255.0L77.9 271.9L87.4 287.6L98.6 302.0L111.3 314.8L125.0 326.0L139.7 335.5L155.1 343.3L170.9 349.5L187.1 354.0L203.3 357.0L219.4 358.6L235.4 358.9L251.2 357.9L266.6 355.8L281.6 352.7L296.2 348.8L310.3 344.0L324.0 338.5L337.2 332.4L350.0 325.8L362.4 318.7L374.3 311.2L385.8 303.4L397.0 295.2L407.8 286.8L418.4 278.2L428.6 269.4L438.6 260.4L448.4 251.3L458.0 242.1L467.5 232.8L476.9 223.5L486.2 214.1L495.4 204.7L504.6 195.3L513.8 185.9L523.1 176.5L532.5 167.2L542.0 157.9L551.6 148.7L561.4 139.6L571.4 130.6L581.6 121.8L592.2 113.2L603.0 104.8L614.2 96.6L625.7 88.8L637.6 81.3L650.0 74.2L662.8 67.6L676.0 61.5L689.7 56.0L703.8 51.2L718.4 47.3L733.4 44.2L748.8 42.1L764.6 41.1L780.6 41.4L796.7 43.0L812.9 46.0L829.1 50.5L844.9 56.7L860.3 64.5L875.0 74.0L888.7 85.2L901.4 98.0L912.6 112.4L922.1 128.1L929.8 145.0L935.4 162.8L938.8 181.2Z"/><path class="w ey" d="M940.0 200.0L938.8 218.8L935.4 237.2L929.8 255.0L922.1 271.9L912.6 287.6L901.4 302.0L888.7 314.8L875.0 326.0L860.3 335.5L844.9 343.3L829.1 349.5L812.9 354.0L796.7 357.0L780.6 358.6L764.6 358.9L748.8 357.9L733.4 355.8L718.4 352.7L703.8 348.8L689.7 344.0L676.0 338.5L662.8 332.4L650.0 325.8L637.6 318.7L625.7 311.2L614.2 303.4L603.0 295.2L592.2 286.8L581.6 278.2L571.4 269.4L561.4 260.4L551.6 251.3L542.0 242.1L532.5 232.8L523.1 223.5L513.8 214.1L504.6 204.7L495.4 195.3L486.2 185.9L476.9 176.5L467.5 167.2L458.0 157.9L448.4 148.7L438.6 139.6L428.6 130.6L418.4 121.8L407.8 113.2L397.0 104.8L385.8 96.6L374.3 88.8L362.4 81.3L350.0 74.2L337.2 67.6L324.0 61.5L310.3 56.0L296.2 51.2L281.6 47.3L266.6 44.2L251.2 42.1L235.4 41.1L219.4 41.4L203.3 43.0L187.1 46.0L170.9 50.5L155.1 56.7L139.7 64.5L125.0 74.0L111.3 85.2L98.6 98.0L87.4 112.4L77.9 128.1L70.2 145.0L64.6 162.8L61.2 181.2L60.0 200.0L61.2 218.8L64.6 237.2L70.2 255.0L77.9 271.9L87.4 287.6L98.6 302.0L111.3 314.8L125.0 326.0L139.7 335.5L155.1 343.3L170.9 349.5L187.1 354.0L203.3 357.0L219.4 358.6L235.4 358.9L251.2 357.9L266.6 355.8L281.6 352.7L296.2 348.8L310.3 344.0L324.0 338.5L337.2 332.4L350.0 325.8L362.4 318.7L374.3 311.2L385.8 303.4L397.0 295.2L407.8 286.8L418.4 278.2L428.6 269.4L438.6 260.4L448.4 251.3L458.0 242.1L467.5 232.8L476.9 223.5L486.2 214.1L495.4 204.7L504.6 195.3L513.8 185.9L523.1 176.5L532.5 167.2L542.0 157.9L551.6 148.7L561.4 139.6L571.4 130.6L581.6 121.8L592.2 113.2L603.0 104.8L614.2 96.6L625.7 88.8L637.6 81.3L650.0 74.2L662.8 67.6L676.0 61.5L689.7 56.0L703.8 51.2L718.4 47.3L733.4 44.2L748.8 42.1L764.6 41.1L780.6 41.4L796.7 43.0L812.9 46.0L829.1 50.5L844.9 56.7L860.3 64.5L875.0 74.0L888.7 85.2L901.4 98.0L912.6 112.4L922.1 128.1L929.8 145.0L935.4 162.8L938.8 181.2Z"/><path class="w n" pathLength="100" d="M925.0 200.0L924.0 216.9L920.9 233.6L915.8 249.6L908.8 264.9L900.2 279.1L890.1 292.1L878.7 303.7L866.2 313.8L852.8 322.5L838.8 329.6L824.3 335.2L809.5 339.4L794.6 342.2L779.7 343.6L764.9 343.9L750.3 343.0L735.9 341.0L721.9 338.1L708.2 334.4L694.9 329.9L681.9 324.7L669.4 319.0L657.2 312.7L645.4 305.9L633.9 298.7L622.8 291.1L612.0 283.2L601.5 275.1L591.3 266.7L581.3 258.1L571.5 249.3L561.9 240.4L552.4 231.3L543.0 222.2L533.8 212.9L524.5 203.6L515.3 194.2L506.1 184.8L496.8 175.4L487.5 165.9L478.1 156.5L468.5 147.1L458.7 137.8L448.7 128.5L438.5 119.4L428.0 110.3L417.2 101.5L406.0 92.8L394.5 84.4L382.5 76.2L370.1 68.4L357.2 61.0L343.8 54.1L329.9 47.7L315.5 41.9L300.6 36.9L285.1 32.7L269.1 29.4L252.7 27.2L235.8 26.1L218.6 26.4L201.2 28.1L183.7 31.4L166.2 36.3L149.0 43.0L132.2 51.5L116.2 61.9L101.2 74.1L87.4 88.1L75.1 103.8L64.6 121.1L56.2 139.6L50.0 159.1L46.3 179.4L45.0 200.0L46.3 220.6L50.0 240.9L56.2 260.4L64.6 278.9L75.1 296.2L87.4 311.9L101.2 325.9L116.2 338.1L132.2 348.5L149.0 357.0L166.2 363.7L183.7 368.6L201.2 371.9L218.6 373.6L235.8 373.9L252.7 372.8L269.1 370.6L285.1 367.3L300.6 363.1L315.5 358.1L329.9 352.3L343.8 345.9L357.2 339.0L370.1 331.6L382.5 323.8L394.5 315.6L406.0 307.2L417.2 298.5L428.0 289.7L438.5 280.6L448.7 271.5L458.7 262.2L468.5 252.9L478.1 243.5L487.5 234.1L496.8 224.6L506.1 215.2L515.3 205.8L524.5 196.4L533.8 187.1L543.0 177.8L552.4 168.7L561.9 159.6L571.5 150.7L581.3 141.9L591.3 133.3L601.5 124.9L612.0 116.8L622.8 108.9L633.9 101.3L645.4 94.1L657.2 87.3L669.4 81.0L681.9 75.3L694.9 70.1L708.2 65.6L721.9 61.9L735.9 59.0L750.3 57.0L764.9 56.1L779.7 56.4L794.6 57.8L809.5 60.6L824.3 64.8L838.8 70.4L852.8 77.5L866.2 86.2L878.7 96.3L890.1 107.9L900.2 120.9L908.8 135.1L915.8 150.4L920.9 166.4L924.0 183.1Z"/></g><path class="case" d="M544.6 244.6L537.0 237.3L529.5 229.9L522.1 222.4L514.7 215.0L507.3 207.5L500.0 200.0L492.7 192.5L485.3 185.0L477.9 177.6L470.5 170.1L463.0 162.7L455.4 155.4"/><g class="over"><path class="w l" pathLength="100" d="M543.6 264.4L535.5 256.7L527.6 249.1L519.8 241.4L512.1 233.7L504.4 225.9L496.8 218.2L489.3 210.5L481.7 202.8L474.2 195.1L466.7 187.5L459.1 179.9L451.4 172.4L443.7 164.9L435.9 157.5"/><path class="w e" pathLength="100" d="M553.8 253.4L545.9 245.9L538.1 238.3L530.4 230.7L522.7 223.1L515.1 215.4L507.5 207.7L500.0 200.0L492.5 192.3L484.9 184.6L477.3 176.9L469.6 169.3L461.9 161.7L454.1 154.1L446.2 146.6"/><path class="w ey" d="M553.8 253.4L545.9 245.9L538.1 238.3L530.4 230.7L522.7 223.1L515.1 215.4L507.5 207.7L500.0 200.0L492.5 192.3L484.9 184.6L477.3 176.9L469.6 169.3L461.9 161.7L454.1 154.1L446.2 146.6"/><path class="w n" pathLength="100" d="M564.1 242.5L556.3 235.1L548.6 227.6L540.9 220.1L533.3 212.5L525.8 204.9L518.3 197.2L510.7 189.5L503.2 181.8L495.6 174.1L487.9 166.3L480.2 158.6L472.4 150.9L464.5 143.3L456.4 135.6"/></g><g transform="translate(60 200)"><rect class="pl" x="-60" y="-42" width="120" height="84" rx="9"/><rect class="dr" x="-52" y="-24" width="104" height="48" rx="3"/><rect class="mn" x="-46" y="-16" width="12" height="32" rx="1.5"/><rect class="rk" x="-30" y="-16" width="12" height="32" rx="1.5"/><rect class="rk" x="-14" y="-16" width="12" height="32" rx="1.5"/><rect class="rk" x="2" y="-16" width="12" height="32" rx="1.5"/><rect class="rk" x="18" y="-16" width="12" height="32" rx="1.5"/><rect class="rk" x="34" y="-16" width="12" height="32" rx="1.5"/></g><g transform="translate(768 359)"><rect class="pl" x="-62" y="-38" width="124" height="76" rx="9"/><g transform="translate(-30 4)"><rect class="sl" x="-3.5" y="-17" width="7" height="13" rx="1"/><rect class="sl" x="-15" y="3" width="11" height="6" rx="1"/><rect class="sl" x="4" y="3" width="11" height="6" rx="1"/></g><g transform="translate(30 4)"><rect class="sl" x="-3.5" y="-17" width="7" height="13" rx="1"/><rect class="sl" x="-15" y="3" width="11" height="6" rx="1"/><rect class="sl" x="4" y="3" width="11" height="6" rx="1"/></g><rect class="rk" x="-7" y="-27" width="5" height="11" rx="1"/><rect class="rk" x="2" y="-27" width="5" height="11" rx="1"/></g><g transform="translate(247 42)"><rect class="pl" x="-38" y="-38" width="76" height="76" rx="9"/><rect class="rk" x="-9" y="-16" width="18" height="32" rx="2"/></g><g transform="translate(753 42)"><rect class="pl" x="-62" y="-38" width="124" height="76" rx="9"/><g transform="translate(-30 4)"><rect class="sl" x="-3.5" y="-17" width="7" height="13" rx="1"/><rect class="sl" x="-15" y="3" width="11" height="6" rx="1"/><rect class="sl" x="4" y="3" width="11" height="6" rx="1"/></g><g transform="translate(30 4)"><rect class="sl" x="-3.5" y="-17" width="7" height="13" rx="1"/><rect class="sl" x="-15" y="3" width="11" height="6" rx="1"/><rect class="sl" x="4" y="3" width="11" height="6" rx="1"/></g><rect class="rk" x="-7" y="-27" width="5" height="11" rx="1"/><rect class="rk" x="2" y="-27" width="5" height="11" rx="1"/></g><g transform="translate(247 358)"><rect class="pl" x="-38" y="-38" width="76" height="76" rx="9"/><rect class="rk" x="-9" y="-16" width="18" height="32" rx="2"/></g></svg>
+</div>
+<div class="facts"><dl class="wrap">
+<div><dt>Limited company since 2013</dt><dd>Registered at Companies House for electrical installation, number 08747892.</dd></div>
+<div><dt>On a letting agent's approved list</dt><dd>Chelton Brown names Infinity as an electrician on its approved contractor list.</dd></div>
+<div><dt>Two towns covered</dt><dd>Work is taken on in both Northampton and Daventry.</dd></div>
+</dl></div></div>
+
+<section id="fault"><div class="wrap">
+<h2>Power gone off? Check this first</h2>
+<p class="intro">Pick what you can see. Some of these you can sort out yourself in a minute, and some need an electrician.</p>
+<div class="fault">
+<div class="pick" id="pick" hidden>
+<button type="button" aria-pressed="true" aria-controls="a1">The whole house is off</button>
+<button type="button" aria-pressed="false" aria-controls="a2">Some sockets or lights are off</button>
+<button type="button" aria-pressed="false" aria-controls="a3">A switch keeps tripping</button>
+<button type="button" aria-pressed="false" aria-controls="a4">Burning smell, buzzing or sparks</button>
+</div>
+<div aria-live="polite">
+<div class="ans" id="a1"><h3>The whole house is off</h3><ol><li>Look outside. If the neighbours are off too, it's probably a power cut. Call 105, free, to report it.</li><li>If it's only you, look at the main switch on your fuse box. If it has dropped, push it back up once.</li><li>If it drops again or nothing comes on, leave it off and call.</li></ol></div>
+<div class="ans" id="a2"><h3>Some sockets or lights are off</h3><ol><li>Open the fuse box cover and look for one switch pointing the other way from the rest.</li><li>Unplug what was in use on that circuit, then push the switch back up once.</li><li>If it stays up, plug things back in one at a time. The one that trips it is likely to be faulty.</li><li>If no switch has tripped, call. The fault may be in the wiring.</li></ol></div>
+<div class="ans" id="a3"><h3>A switch keeps tripping</h3><ol><li>Stop resetting it. It's cutting the power because it has found a fault.</li><li>Unplug everything on that circuit and leave the switch down.</li><li>Note which rooms are affected and what was running at the time, then call.</li></ol></div>
+<div class="ans" id="a4"><h3>Burning smell, buzzing or sparks</h3><ol><li>If there's smoke or fire, get everyone out and call 999.</li><li>If it's safe to reach, turn off the main switch at the fuse box.</li><li>Don't touch the socket, switch or appliance. Keep everyone away from it and call.</li></ol></div>
+</div></div>
+<p class="note">General safety guidance. Never take the cover off a socket, switch or fuse box yourself.</p>
+</div></section>
+
+<section id="job" class="job"><div class="wrap">
+<div><h2>Describe your job by text</h2>
+<p class="intro">Fill this in and your phone opens a text that's ready to send. Nothing is stored on this page.</p></div>
+<form id="f">
+<div class="two">
+<div><label for="who">The property is</label><select id="who"><option>my own home</option><option>a home I rent</option><option>a property I let or manage</option><option>a business premises</option></select></div>
+<div><label for="where">It's in or near</label><select id="where"><option>Northampton</option><option>Daventry</option><option>somewhere in between</option></select></div>
+</div>
+<div><label for="what">What needs doing?</label><textarea id="what" placeholder="Kitchen sockets stopped working last night"></textarea></div>
+<div class="acts" style="margin:0"><a class="btn" id="sms" href="sms:+447919074466">Write the text</a><a class="btn alt" href="tel:+447919074466">Call instead</a></div>
+</form>
+</div></section>
+
+<section id="services"><div class="wrap">
+<h2>Electrical work</h2>
+<p class="tag">Example list for this preview. Infinity will confirm the real one.</p>
+<ul class="svc">
+<li><b>Faults and repairs</b><span>Tripping circuits, dead sockets and lights that won't come on.</span></li>
+<li><b>Sockets, switches and lighting</b><span>Adding, moving or replacing them.</span></li>
+<li><b>Fuse boxes</b><span>Replacing an old fuse box with a modern consumer unit.</span></li>
+<li><b>Rewiring</b><span>One room, an extension or the whole property.</span></li>
+<li><b>Testing for landlords</b><span>Electrical checks and reports for rented homes.</span></li>
+</ul>
+</div></section>
+</main>
+<footer id="contact"><div class="wrap">
+<h2>Talk to an electrician</h2>
+<div class="nums">
+<p><span>Mobile</span><a href="tel:+447919074466">07919 074466</a></p>
+<p><span>Landline</span><a href="tel:+441604866335">01604 866335</a></p>
+</div>
+<div class="legal">
+<p>Infinity Electrical Contractors Ltd. Company number 08747892.</p>
+<p>Registered office: <a href="https://www.google.com/maps/search/?api=1&amp;query=587+Obelisk+Rise+Northampton+NN2+8SZ">587 Obelisk Rise, Northampton NN2 8SZ</a></p>
+<p>Opening hours and prices: call to check.</p>
+</div></div></footer>
+<script type="module">
+document.documentElement.classList.add('js');
+const pick=document.getElementById('pick'),btns=[...pick.children];
+const show=b=>btns.forEach(x=>{const on=x===b;x.setAttribute('aria-pressed',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on});
+pick.hidden=false;show(btns[0]);
+pick.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b)});
+const $=id=>document.getElementById(id);
+const write=()=>{const t=$('what').value.trim();$('sms').href='sms:+447919074466?&body='+encodeURIComponent(`Hello, I need an electrician. The property is ${$('who').value}, ${$('where').value==='somewhere in between'?'between Northampton and Daventry':'in or near '+$('where').value}.${t?' '+t:''}`)};
+$('f').addEventListener('input',write);$('f').addEventListener('submit',e=>e.preventDefault());write();
+</script>
+</body></html>
