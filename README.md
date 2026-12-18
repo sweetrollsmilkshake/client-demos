@@ -15,5 +15,6 @@ Demo websites for local businesses, served with GitHub Pages. Each business live
 - `steve-farmer-plumbing-and-heating/` – Steve Farmer Plumbing & Heating Ltd, plumbing and heating, Northampton
 - `darren-osborne-decorators/` – Darren Osborne Decorators Ltd, painting and decorating, Olney
 - `infinity-electrical-contractors/` – Infinity Electrical Contractors Ltd, electricians, Northampton and Daventry
+- `gemini-cars/` – Gemini Cars Ltd, private hire, Kempston, Bedford
 
 All pages are marked as demos and set to `noindex`.
