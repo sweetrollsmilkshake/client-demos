@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Havanna Cars | Private hire cars and minibuses, Bedford (demo)</title>
+<meta name="description" content="Demo website concept for Havanna Cars Ltd, private hire on Ampthill Road, Bedford.">
+<meta name="theme-color" content="#1FB3A3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233B0D17'/%3E%3Crect x='7' y='6' width='6' height='20' rx='2.5' fill='%23FFD659'/%3E%3Crect x='19' y='6' width='6' height='20' rx='2.5' fill='%23FFD659'/%3E%3Crect x='10' y='13' width='12' height='6' fill='%23FFD659'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800;900&family=Sofia+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wall:#1FB3A3;--wall-lt:#5CCDC0;--wine:#3B0D17;--wine-2:#5A1826;--wine-soft:#6E4049;
+  --seat:#FFD659;--white:#fff;--tint:#EAF7F5;--line:#CFE6E2;
+  --display:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;--body:"Sofia Sans",system-ui,sans-serif;
+  --gap:clamp(3.25rem,8vw,6rem)
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--wine);font:400 1.125rem/1.55 var(--body)}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+.wrap{width:min(100% - 2rem,70rem);margin-inline:auto}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px;border-radius:4px}
+.dark :focus-visible{outline-color:var(--seat)}
+.skip{position:absolute;left:-999px;top:0;background:var(--wine);color:#fff;padding:.7rem 1rem;z-index:9}
+.skip:focus{left:1rem;top:1rem}
+.demo-bar{background:var(--wine);color:#fff;font-size:.95rem;line-height:1.4;text-align:center;padding:.65rem 1rem}
+h1,h2{font-family:var(--display);font-weight:900;line-height:.92;text-wrap:balance}
+h2{font-size:clamp(2.5rem,6vw,4rem)}
+h3{font-size:1.3rem;font-weight:800;line-height:1.2}
+
+.hero{background:var(--wall);overflow:hidden}
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.1rem}
+.brand{font:900 1.9rem/1 var(--display);text-decoration:none}
+.tel{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:800;text-decoration-thickness:2px;text-underline-offset:4px;white-space:nowrap}
+.hero-in{padding-block:clamp(1.75rem,5vw,3.75rem) clamp(2.5rem,6vw,4.5rem)}
+.hero h1{font-size:clamp(3.6rem,13.5vw,9rem);max-width:9em}
+.lede{font-size:clamp(1.15rem,2vw,1.35rem);max-width:34rem;margin-top:1.1rem}
+
+.planner{margin-top:clamp(1.75rem,4vw,2.75rem);display:grid;gap:1.5rem}
+.step{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.step p{font-weight:800;font-size:1.2rem}
+.count{display:flex;align-items:center;background:#fff;border-radius:12px;overflow:hidden}
+.count button{width:3.25rem;height:3.25rem;border:0;background:none;color:var(--wine);font:800 1.7rem/1 var(--body);cursor:pointer}
+.count button:hover{background:var(--tint)}
+.count button:disabled{color:#a98d93;cursor:not-allowed}
+.count button:focus-visible{outline-offset:-4px}
+.count output{min-width:3.4rem;text-align:center;font:900 2.3rem/1 var(--display)}
+.bus{--cols:4;--s:clamp(1.4rem,6.6vw,4.4rem);display:grid;grid-template-columns:auto 1fr;align-items:stretch;width:max-content;max-width:100%;background:var(--white);border:4px solid var(--wine);border-radius:16px 44px 44px 16px;padding:clamp(.55rem,1.5vw,1rem);padding-right:0}
+.seats{display:grid;grid-template-columns:repeat(var(--cols),var(--s));grid-template-rows:var(--s) var(--s);gap:clamp(.9rem,2.6vw,1.7rem) clamp(.22rem,.8vw,.6rem)}
+.seat{border:3px solid var(--wine);border-radius:28% 14% 14% 28%;background:transparent;transition:background-color .18s;position:relative}
+.seat::before{content:"";position:absolute;left:-3px;top:12%;bottom:12%;width:24%;border-right:3px solid var(--wine)}
+.seat.on{background:var(--seat)}
+.cab{width:clamp(2.2rem,8vw,5.5rem);margin-left:clamp(.4rem,1.4vw,1rem);border-left:3px solid var(--wine);display:grid;place-items:center}
+.cab i{width:clamp(1rem,3.4vw,2.2rem);height:clamp(1.9rem,7vw,4.4rem);background:var(--wall-lt);border:3px solid var(--wine);border-radius:4px 14px 14px 4px}
+.ask{display:grid;gap:1rem;justify-items:start}
+.ask p{font-size:1.2rem;max-width:36rem;min-height:3.1em}
+.ask strong{font-weight:800}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.4rem;padding:.7rem 1.6rem;border-radius:12px;background:var(--wine);color:#fff;font-weight:800;font-size:1.2rem;text-decoration:none;transition:background-color .15s}
+.btn:hover{background:var(--wine-2)}
+.note{font-size:.98rem}
+@media (min-width:900px){.planner{grid-template-columns:auto 1fr;column-gap:3rem;align-items:center}.step{grid-column:1/-1}.bus[data-size="large"]{--s:3.35rem}}
+
+section{padding-block:var(--gap)}
+.jobs{display:grid;gap:0;margin-top:2rem;border-top:3px solid var(--wine)}
+.jobs li{display:grid;gap:.4rem;padding-block:1.5rem;border-bottom:1px solid var(--line)}
+.jobs p{color:var(--wine-soft);max-width:40rem}
+@media (min-width:760px){.jobs li{grid-template-columns:18rem 1fr;gap:2rem;align-items:baseline}}
+
+.ready{background:var(--seat)}
+.ready .wrap{display:grid;gap:2rem}
+.ready ul{display:grid;gap:.9rem}
+.ready li{display:flex;gap:.9rem;font-size:1.25rem;font-weight:600;line-height:1.35}
+.ready li::before{content:"";flex:none;width:1.35rem;height:1.35rem;margin-top:.12rem;border:3px solid var(--wine);border-radius:5px;background:#fff}
+.ready .lead{margin-top:1rem;max-width:26rem}
+@media (min-width:800px){.ready .wrap{grid-template-columns:1fr 1fr;align-items:start;gap:4rem}}
+
+.about .wrap{display:grid;gap:2rem}
+.about .txt{display:grid;gap:1rem;max-width:38rem}
+@media (min-width:860px){.about .wrap{grid-template-columns:1fr 1.15fr;gap:4rem}}
+
+.find{background:var(--wine);color:#fff}
+.find .wrap{display:grid;gap:2.25rem}
+.find dl{display:grid;gap:1.4rem}
+.find dt{font-weight:800;color:var(--seat)}
+.find address{font-style:normal}
+.find dd a{text-underline-offset:4px}
+.find .big{font:900 clamp(3rem,11vw,5.5rem)/1 var(--display);text-decoration:none;white-space:nowrap}
+.find .big:hover{color:var(--seat)}
+.find .btn{background:var(--seat);color:var(--wine)}
+.find .btn:hover{background:#fff}
+.find .call{display:grid;gap:1.1rem;justify-items:start;align-content:start}
+@media (min-width:860px){.find .wrap{grid-template-columns:1.2fr 1fr;gap:4rem}}
+footer{background:var(--wine);color:#E9D9DC;font-size:.98rem;padding-block:1.5rem 2.25rem}
+footer .wrap{border-top:1px solid #7b4a54;padding-top:1.5rem;display:grid;gap:.5rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar" role="note">Demo website. A concept prepared by Przemyslaw Maslowski for Havanna Cars. This is not the company's official site.</div>
+
+<div class="hero">
+  <header class="wrap top">
+    <a class="brand" href="#main">Havanna Cars</a>
+    <a class="tel" href="tel:+441234339982">01234 339982</a>
+  </header>
+  <main id="main" class="wrap hero-in">
+    <h1>One of you, or the whole group.</h1>
+    <p class="lede">Private hire cars and minibuses from Ampthill Road, Bedford. Tell us how many are travelling and we'll take it from there.</p>
+    <div class="planner">
+      <div class="step">
+        <p id="q">How many passengers?</p>
+        <div class="count" role="group" aria-labelledby="q">
+          <button type="button" id="less" aria-label="One passenger fewer">&minus;</button>
+          <output id="n" aria-live="polite">4</output>
+          <button type="button" id="more" aria-label="One passenger more">+</button>
+        </div>
+      </div>
+      <div class="bus" id="bus" aria-hidden="true" data-size="small">
+        <div class="seats" id="seats"><span class="seat on"></span><span class="seat on"></span><span class="seat"></span><span class="seat"></span><span class="seat on"></span><span class="seat on"></span><span class="seat"></span><span class="seat"></span></div>
+        <div class="cab"><i></i></div>
+      </div>
+      <div class="ask">
+        <p id="say" aria-live="polite">Ask for a vehicle with <strong>up to 8 seats</strong>, and say there are 4 of you.</p>
+        <a class="btn" href="tel:+441234339982">Call 01234 339982</a>
+        <p class="note" style="min-height:0;font-size:.98rem">Seat plan is an illustration, not a specific vehicle.</p>
+      </div>
+    </div>
+  </main>
+</div>
+
+<section aria-labelledby="jobs-h">
+  <div class="wrap">
+    <h2 id="jobs-h">What we do</h2>
+    <ul class="jobs">
+      <li><h3>Private hire, up to 8 seats</h3><p>Pre-booked trips for one person, a couple or a family. Call for a price before you travel.</p></li>
+      <li><h3>Groups, 9 seats and over</h3><p>Keep everyone in one vehicle instead of splitting across several cars. Call with your date and numbers.</p></li>
+      <li><h3>Home-to-school transport</h3><p>Havanna Cars was one of the operators Bedford Borough Council contracted for school transport in 2024/25, for pupils with special educational needs and disabilities.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="ready" aria-labelledby="ready-h">
+  <div class="wrap">
+    <div>
+      <h2 id="ready-h">Booking takes one call</h2>
+      <p class="lead">Have these to hand and we can give you a price on the phone.</p>
+    </div>
+    <ul>
+      <li>Where you're being picked up, with the postcode</li>
+      <li>Where you're going</li>
+      <li>The day and time you need to be there</li>
+      <li>How many people, and how many bags</li>
+      <li>Anything that would make the trip easier for a passenger</li>
+    </ul>
+  </div>
+</section>
+
+<section class="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <h2 id="about-h">On Ampthill Road, in business since 2007</h2>
+    <div class="txt">
+      <p>Havanna Cars Limited was set up in December 2007 and is based at 290a Ampthill Road in Bedford.</p>
+      <p>The company appears on Bedford Borough Council's March 2026 list of approved transport operators in both groups: vehicles with up to 8 seats, and vehicles with 9 seats and over.</p>
+    </div>
+  </div>
+</section>
+
+<section class="find dark" aria-labelledby="find-h">
+  <div class="wrap">
+    <div class="call">
+      <h2 id="find-h">Call to book</h2>
+      <a class="big" href="tel:+441234339982">01234 339982</a>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Havanna+Cars+290a+Ampthill+Road+Bedford+MK42+9QL">Get directions</a>
+    </div>
+    <dl>
+      <div><dt>Office</dt><dd><address>290a Ampthill Road<br>Bedford<br>MK42 9QL</address></dd></div>
+      <div><dt>Opening hours</dt><dd>Please call the office to check.</dd></div>
+      <div><dt>Prices</dt><dd>Call for prices.</dd></div>
+    </dl>
+  </div>
+</section>
+<footer class="dark"><div class="wrap">
+  <p>Havanna Cars Limited, company number 06449730, registered in England and Wales.</p>
+  <p>Demo website prepared by Przemyslaw Maslowski. Your own photos, fares, hours and areas covered would be added to the finished site.</p>
+</div></footer>
+
+<script>
+(function(){
+  var n=4,min=1,max=16,$=function(i){return document.getElementById(i)};
+  var seats=$('seats'),bus=$('bus'),out=$('n'),say=$('say'),less=$('less'),more=$('more');
+  function draw(){
+    var big=n>8,total=big?16:8,cols=total/2,h='';
+    // fill from the front (right-hand side) in pairs
+    for(var r=0;r<2;r++)for(var c=0;c<cols;c++){var order=(cols-1-c)*2+r;h+='<span class="seat'+(order<n?' on':'')+'"></span>'}
+    bus.style.setProperty('--cols',cols);bus.dataset.size=big?'large':'small';seats.innerHTML=h;
+    out.textContent=n===max?n+'+':n;
+    less.disabled=n===min;more.disabled=n===max;
+    var who=n===1?"it's just you":n===max?'there are 16 or more of you':'there are '+n+' of you';
+    say.innerHTML='Ask for a vehicle with <strong>'+(big?'9 seats or more':'up to 8 seats')+'</strong>, and say '+who+'.';
+  }
+  less.addEventListener('click',function(){if(n>min){n--;draw()}});
+  more.addEventListener('click',function(){if(n<max){n++;draw()}});
+  draw();
+})();
+</script>
+</body>
+</html>
