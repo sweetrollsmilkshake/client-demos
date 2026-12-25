@@ -17,5 +17,6 @@ Demo websites for local businesses, served with GitHub Pages. Each business live
 - `infinity-electrical-contractors/` – Infinity Electrical Contractors Ltd, electricians, Northampton and Daventry
 - `gemini-cars/` – Gemini Cars Ltd, private hire, Kempston, Bedford
 - `havanna-cars/` – Havanna Cars Ltd, private hire cars and minibuses, Bedford
+- `camline-services/` – Camline Services (East Midlands) Ltd, drainage specialists, Northampton (redesign concept)
 
 All pages are marked as demos and set to `noindex`.
