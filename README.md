@@ -18,5 +18,6 @@ Demo websites for local businesses, served with GitHub Pages. Each business live
 - `gemini-cars/` – Gemini Cars Ltd, private hire, Kempston, Bedford
 - `havanna-cars/` – Havanna Cars Ltd, private hire cars and minibuses, Bedford
 - `camline-services/` – Camline Services (East Midlands) Ltd, drainage specialists, Northampton (redesign concept)
+- `dking-electrical/` – DKing Electrical LTD, electricians and EV charger installers, Milton Keynes (redesign concept)
 
 All pages are marked as demos and set to `noindex`.
