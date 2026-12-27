@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Steve's Handyman Services | Handyman, plumbing and decorating, Bletchley, Milton Keynes (redesign concept)</title>
+<meta name="description" content="Redesign concept for Steve's Handyman Services Ltd, Bletchley, Milton Keynes: odd jobs, plumbing repairs, decorating, flat pack and appliance installs.">
+<meta name="theme-color" content="#1E2A3A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231E2A3A'/%3E%3Cpath d='M9 23l8-8m2.5-6.5a4 4 0 0 0 4 5.5l-2-2 1.5-1.5 2 2a4 4 0 0 0-5.5-4z' stroke='%23F08A3C' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F6F1E7;--cream-2:#EDE5D5;--ink:#1E2A3A;--ink-2:#2B3A4F;--muted:#59616D;
+  --orange:#E0662A;--orange-lt:#F08A3C;--sage:#5E7F63;--sage-lt:#DCE6DA;--line:#D9CFBC;--white:#fff;
+  --serif:"Young Serif",Georgia,serif;--sans:"Figtree",system-ui,sans-serif;--hand:"Caveat","Segoe Print",cursive;
+  --gap:clamp(3.5rem,8vw,6rem);--r:16px
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 1.06rem/1.62 var(--sans)}
+h1,h2,h3,p,ul,ol,figure,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+.wrap{width:min(100% - 2rem,70rem);margin-inline:auto}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--orange);color:var(--white);padding:.7rem 1rem;z-index:30;font-weight:600}
+.skip:focus{left:1rem;top:1rem}
+.demo-bar{background:var(--sage);color:var(--white);font-size:.9rem;line-height:1.45;text-align:center;padding:.6rem 1rem}
+.demo-bar strong{font-weight:700}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4.4vw,2.9rem)}
+h3{font-size:1.3rem;line-height:1.2}
+.eyebrow{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.8rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.1rem;padding:.8rem 1.4rem;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s ease,background-color .15s ease}
+.btn svg{width:1.15rem;height:1.15rem;flex:none}
+.btn-orange{background:var(--orange);color:var(--white)}
+.btn-orange:hover{background:#C9561E}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--cream-2)}
+.btn:active{transform:translateY(1px)}
+
+/* header */
+.top{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.2rem}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none}
+.brand-mark{width:2.4rem;height:2.4rem;border-radius:10px;background:var(--ink);display:grid;place-items:center;flex:none}
+.brand-mark svg{width:1.35rem;height:1.35rem}
+.brand b{font-family:var(--serif);font-weight:400;font-size:1.2rem;line-height:1.1;display:block}
+.brand small{display:block;font-size:.75rem;color:var(--muted);font-weight:600;letter-spacing:.04em}
+.nav{display:flex;align-items:center;gap:1.4rem}
+.nav a.link{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--ink-2)}
+.nav a.link:hover{color:var(--orange)}
+.top .btn{min-height:2.6rem;padding:.5rem 1rem;font-size:.95rem}
+@media (max-width:820px){.nav a.link{display:none}}
+
+/* hero */
+.hero{padding:clamp(2.5rem,6vw,4.5rem) 0 var(--gap)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.hero h1{font-size:clamp(2.5rem,6.4vw,4.4rem)}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p.lead{font-size:1.18rem;color:var(--ink-2);margin-top:1.2rem;max-width:34rem}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.trust{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:1.8rem;font-size:.95rem;color:var(--muted)}
+.trust span{display:inline-flex;align-items:center;gap:.4rem}
+.trust svg{width:1rem;height:1rem;color:var(--sage)}
+
+/* job list note */
+.note{position:relative;background:#FFFDF7;border-radius:6px;padding:2.2rem 1.8rem 1.8rem;box-shadow:0 1px 0 var(--line),0 18px 40px -18px rgba(30,42,58,.35);transform:rotate(1.6deg);
+  background-image:repeating-linear-gradient(to bottom,transparent 0 2.35rem,#E6DECD 2.35rem calc(2.35rem + 1px));background-position:0 2.95rem}
+.note::before{content:"";position:absolute;top:-.85rem;left:50%;width:6.5rem;height:1.7rem;margin-left:-3.25rem;background:rgba(224,102,42,.55);transform:rotate(-3deg);border-radius:2px}
+.note h2{font-family:var(--hand);font-size:2.1rem;line-height:1;color:var(--ink);margin-bottom:.5rem}
+.note li{font-family:var(--hand);font-size:1.6rem;line-height:2.35rem;display:flex;align-items:center;gap:.6rem;color:var(--ink-2)}
+.note li svg{width:1.3rem;height:1.3rem;flex:none;color:var(--sage)}
+.note .sig{font-family:var(--hand);font-size:1.4rem;color:var(--orange);text-align:right;margin-top:.4rem}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.note{max-width:26rem;transform:rotate(1deg)}}
+
+/* ratings strip */
+.strip{background:var(--ink);color:var(--white);padding:2.2rem 0}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.stat b{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,5vw,3rem);line-height:1;display:block;color:var(--orange-lt)}
+.stat span{display:block;margin-top:.4rem;color:#C9D0DA;font-size:.98rem}
+@media (max-width:720px){.strip .wrap{grid-template-columns:1fr}}
+
+section{padding:var(--gap) 0}
+.sec-head{max-width:40rem;margin-bottom:2.5rem}
+.sec-head p{color:var(--muted);margin-top:.8rem}
+
+/* services */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.7rem}
+.card .ico{width:3rem;height:3rem;border-radius:12px;background:var(--sage-lt);display:grid;place-items:center;margin-bottom:1rem;color:var(--sage)}
+.card .ico svg{width:1.5rem;height:1.5rem}
+.card p{color:var(--muted);margin-top:.5rem}
+.card ul{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.45rem}
+.card li{font-size:.88rem;font-weight:600;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:.25rem .75rem}
+@media (max-width:760px){.grid{grid-template-columns:1fr}}
+
+/* how it works */
+.how{background:var(--cream-2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:s}
+.step{position:relative;padding:1.6rem 1.5rem 1.5rem;border-top:3px solid var(--ink)}
+.step::before{counter-increment:s;content:counter(s);font-family:var(--serif);font-size:2.4rem;line-height:1;color:var(--orange);display:block;margin-bottom:.6rem}
+.step p{color:var(--muted);margin-top:.4rem}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+
+/* reviews */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{background:var(--white);border-radius:var(--r);padding:1.6rem;border-left:5px solid var(--orange);display:flex;flex-direction:column;justify-content:space-between;gap:1rem}
+.quote blockquote{font-family:var(--serif);font-size:1.22rem;line-height:1.35}
+.quote figcaption{font-size:.9rem;color:var(--muted);font-weight:600}
+@media (max-width:860px){.quotes{grid-template-columns:1fr}}
+
+/* areas */
+.areas .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.chips li{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:.45rem .85rem;font-weight:600}
+.facts{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.8rem}
+.facts dl{margin:0;display:grid;gap:1rem}
+.facts dt{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.facts dd{margin:.15rem 0 0;font-size:1.05rem}
+@media (max-width:820px){.areas .wrap{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--ink);color:var(--white);text-align:center}
+.contact h2{color:var(--white)}
+.contact p{color:#C9D0DA;max-width:34rem;margin:1rem auto 0}
+.contact .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-top:2rem}
+.contact .btn-line{border-color:var(--white);color:var(--white)}
+.contact .btn-line:hover{background:rgba(255,255,255,.08)}
+.contact .phone{font-family:var(--serif);font-size:clamp(1.8rem,5vw,2.6rem);margin-top:1.6rem;display:block;text-decoration:none;color:var(--orange-lt)}
+
+footer{background:#16202D;color:#9AA4B2;font-size:.9rem;padding:2rem 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+
+.callbar{display:none}
+@media (max-width:640px){
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:15;padding:.6rem;background:rgba(246,241,231,.96);border-top:1px solid var(--line);gap:.6rem}
+  .callbar .btn{flex:1;min-height:3rem}
+  body{padding-bottom:4.4rem}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar" role="note"><strong>Demo website.</strong> A redesign concept prepared by Przemyslaw Maslowski for Steve's Handyman Services Ltd. This is not Steve's Handyman Services Ltd's official site: their current site is steveshms.co.uk.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#main" aria-label="Steve's Handyman Services, home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#F08A3C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l8-8"/><path d="M14.5 3.5a4.5 4.5 0 0 0 5.9 5.9l-2.3-2.3 1.4-1.4"/><path d="M14.5 3.5l2.3 2.3-1.4 1.4"/></svg></span>
+      <span><b>Steve's Handyman Services</b><small>Bletchley · Milton Keynes</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="link" href="#services">Services</a>
+      <a class="link" href="#reviews">Reviews</a>
+      <a class="link" href="#areas">Areas</a>
+      <a class="btn btn-orange" href="tel:+447376010188"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call Steve</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Handyman · Plumbing · Decorating</span>
+        <h1 id="hero-title">That list of little jobs? <em>Steve will sort it.</em></h1>
+        <p class="lead">Dripping taps, flat-pack wardrobes, a new radiator or a freshly painted hallway. One reliable, friendly handyman for the jobs around your home, across Milton Keynes and up to 30 miles around.</p>
+        <div class="ctas">
+          <a class="btn btn-orange" href="tel:+447376010188"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 07376 010188</a>
+          <a class="btn btn-line" href="#services">See what Steve does</a>
+        </div>
+        <div class="trust">
+          <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg>4.97/5 from 447 TrustATrader reviews</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Endorsed by Which? Trusted Traders</span>
+        </div>
+      </div>
+      <aside class="note" aria-label="Example jobs Steve takes on">
+        <h2>Jobs for Steve:</h2>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fix the dripping tap</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Build the flat-pack wardrobe</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>New radiator in the bedroom</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Paint the hallway</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Plumb in the dishwasher</li>
+        </ul>
+        <p class="sig">all done ✓</p>
+      </aside>
+    </div>
+  </section>
+
+  <div class="strip" role="region" aria-label="Ratings and experience">
+    <div class="wrap">
+      <div class="stat"><b>4.97/5</b><span>from 447 reviews on TrustATrader</span></div>
+      <div class="stat"><b>5.0</b><span>from 11 reviews on Which? Trusted Traders, 100% would recommend</span></div>
+      <div class="stat"><b>30+ years</b><span>of hands-on experience</span></div>
+    </div>
+  </div>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Services</span>
+        <h2 id="services-title">Small jobs, done properly</h2>
+        <p>Not sure if your job fits? Give Steve a call and ask. Prices depend on the job, so call for a quote.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7c3 3.6 5.5 6.9 5.5 10.3a5.5 5.5 0 0 1-11 0c0-3.4 2.5-6.7 5.5-10.3z"/></svg></div>
+          <h3>Plumbing repairs and installs</h3>
+          <p>From a dripping tap to a new radiator, plus leak finding and blocked drains and toilets.</p>
+          <ul><li>Taps and tap washers</li><li>Leak repairs</li><li>Radiators</li><li>Power flushing</li><li>Water softeners</li><li>Sinks, wastes and traps</li><li>Hot water cylinders</li><li>Loft tanks and valves</li></ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="15" height="6" rx="1.5"/><path d="M18 6h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-8v3"/><rect x="10" y="14" width="4" height="7" rx="1"/></svg></div>
+          <h3>Painting and decorating</h3>
+          <p>Interior and exterior decorating, painting and wallpapering, with the house kept clean while the work goes on.</p>
+          <ul><li>Interior painting</li><li>Exterior painting</li><li>Wallpapering</li></ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div>
+          <h3>Flat pack and appliances</h3>
+          <p>Flat-pack furniture built and appliances installed, so you don't lose a weekend to instructions.</p>
+          <ul><li>Flat-pack assembly</li><li>Appliance installation</li></ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+          <h3>Home maintenance</h3>
+          <p>The general repairs and odd jobs that keep a home running, all from one person you can trust.</p>
+          <ul><li>Repairs</li><li>Odd jobs</li><li>General maintenance</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How it works</span>
+        <h2 id="how-title">Simple from first call to finished job</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Call Steve</h3><p>Tell him what needs doing. One call can cover the whole list.</p></div>
+        <div class="step"><h3>Get your options</h3><p>Customers say Steve gives clear options, each one priced.</p></div>
+        <div class="step"><h3>Job done, house tidy</h3><p>Work to a high standard, with mats down and the house kept clean.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Reviews</span>
+        <h2 id="reviews-title">What customers say</h2>
+        <p>Short extracts from real customer reviews.</p>
+      </div>
+      <div class="quotes">
+        <figure class="quote"><blockquote>“Reliable, came when he said they would.”</blockquote><figcaption>Which? Trusted Traders review</figcaption></figure>
+        <figure class="quote"><blockquote>“Great communication, quality job, really pleased with the work done.”</blockquote><figcaption>Geoffrey, TrustATrader review</figcaption></figure>
+        <figure class="quote"><blockquote>“To an excellent standard for a great price.”</blockquote><figcaption>Nicola, TrustATrader review</figcaption></figure>
+        <figure class="quote"><blockquote>“Always very friendly, helpful and polite.”</blockquote><figcaption>Which? Trusted Traders review</figcaption></figure>
+        <figure class="quote"><blockquote>“Do what they say they are going to.”</blockquote><figcaption>Zoë, TrustATrader review</figcaption></figure>
+        <figure class="quote"><blockquote>“Every job was completed to a high standard.”</blockquote><figcaption>Which? Trusted Traders review</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas" class="areas" aria-labelledby="areas-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Areas covered</span>
+        <h2 id="areas-title">Milton Keynes and up to 30 miles around</h2>
+        <ul class="chips">
+          <li>Milton Keynes</li><li>Bletchley</li><li>Buckingham</li><li>Aylesbury</li><li>Woburn</li><li>Leighton Buzzard area (LU7)</li><li>MK17 · MK18</li><li>HP17 · HP18 · HP20 · HP22 · HP27</li><li>Bicester area (OX26)</li>
+        </ul>
+      </div>
+      <div class="facts">
+        <dl>
+          <div><dt>Based in</dt><dd>Bletchley, Milton Keynes</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+447376010188">07376 010188</a></dd></div>
+          <div><dt>Bookings</dt><dd>Call to arrange a visit at a time that suits you</dd></div>
+          <div><dt>Approved by</dt><dd>Which? Trusted Traders and TrustATrader</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Got a job that needs doing?</h2>
+      <p>Call Steve to talk it through and get a price. Friendly, reliable and tidy, as hundreds of customers have said.</p>
+      <a class="phone" href="tel:+447376010188">07376 010188</a>
+      <div class="ctas">
+        <a class="btn btn-orange" href="tel:+447376010188">Call now</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Bletchley%2C%20Milton%20Keynes" rel="noopener">Bletchley on the map</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Steve's Handyman Services Ltd · Registered in England and Wales, company no. 13033394</span>
+    <span>Redesign concept by Przemyslaw Maslowski</span>
+  </div>
+</footer>
+
+<div class="callbar" aria-label="Quick contact">
+  <a class="btn btn-orange" href="tel:+447376010188">Call Steve</a>
+  <a class="btn btn-line" href="#services">Services</a>
+</div>
+</body>
+</html>

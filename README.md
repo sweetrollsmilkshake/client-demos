@@ -19,5 +19,6 @@ Demo websites for local businesses, served with GitHub Pages. Each business live
 - `havanna-cars/` – Havanna Cars Ltd, private hire cars and minibuses, Bedford
 - `camline-services/` – Camline Services (East Midlands) Ltd, drainage specialists, Northampton (redesign concept)
 - `dking-electrical/` – DKing Electrical LTD, electricians and EV charger installers, Milton Keynes (redesign concept)
+- `steves-handyman-services/` – Steve's Handyman Services Ltd, handyman, plumbing and decorating, Bletchley, Milton Keynes (redesign concept)
 
 All pages are marked as demos and set to `noindex`.
