@@ -21,5 +21,6 @@ Demo websites for local businesses, served with GitHub Pages. Each business live
 - `dking-electrical/` – DKing Electrical LTD, electricians and EV charger installers, Milton Keynes (redesign concept)
 - `steves-handyman-services/` – Steve's Handyman Services Ltd, handyman, plumbing and decorating, Bletchley, Milton Keynes (redesign concept)
 - `marbel-plumbing-and-heating/` – Marbel Plumbing & Heating Ltd, gas, heating and plumbing, Bletchley, Milton Keynes (redesign concept)
+- `esk-decorating-contractors/` – ESK Decorating Contractors Ltd, painting and decorating, Bletchley, Milton Keynes (redesign concept)
 
 All pages are marked as demos and set to `noindex`.
