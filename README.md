@@ -25,5 +25,6 @@ Demo websites for local businesses, served with GitHub Pages. Each business live
 - `aa-electrical-services/` – A A Electrical Services Ltd, electricians, Rushden, Northamptonshire (redesign concept)
 - `mj-burrells-plumbing-and-heating/` – M J Burrells Plumbing and Heating Ltd, plumbing, heating and bathrooms, Wilden, Bedford (redesign concept)
 - `mike-carroll-roofing/` – Mike Carroll Limited, roofing, roofline and cladding, Stoke Mandeville, Aylesbury (redesign concept)
+- `admk-electrical/` – ADMK Electrical Ltd, electricians, Milton Keynes (redesign concept)
 
 All pages are marked as demos and set to `noindex`.
